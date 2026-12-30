@@ -1,0 +1,3286 @@
+date,region,product,units,revenue
+2025-01-01,Selangor,Facial,3,540
+2025-01-01,Selangor,Laser,3,1350
+2025-01-01,Selangor,Consultation,4,400
+2025-01-01,Kuala Lumpur,Facial,7,1260
+2025-01-01,Kuala Lumpur,Laser,7,3150
+2025-01-01,Kuala Lumpur,Consultation,6,600
+2025-01-01,Penang,Facial,9,1620
+2025-01-01,Penang,Laser,3,1350
+2025-01-01,Penang,Consultation,9,900
+2025-01-02,Selangor,Facial,3,540
+2025-01-02,Selangor,Laser,2,900
+2025-01-02,Selangor,Consultation,10,1000
+2025-01-02,Kuala Lumpur,Facial,3,540
+2025-01-02,Kuala Lumpur,Laser,3,1350
+2025-01-02,Kuala Lumpur,Consultation,2,200
+2025-01-02,Penang,Facial,4,720
+2025-01-02,Penang,Laser,3,1350
+2025-01-02,Penang,Consultation,3,300
+2025-01-03,Selangor,Facial,5,900
+2025-01-03,Selangor,Laser,3,1350
+2025-01-03,Selangor,Consultation,7,700
+2025-01-03,Kuala Lumpur,Facial,3,540
+2025-01-03,Kuala Lumpur,Laser,9,4050
+2025-01-03,Kuala Lumpur,Consultation,6,600
+2025-01-03,Penang,Facial,0,0
+2025-01-03,Penang,Laser,6,2700
+2025-01-03,Penang,Consultation,6,600
+2025-01-04,Selangor,Facial,6,1080
+2025-01-04,Selangor,Laser,8,3600
+2025-01-04,Selangor,Consultation,6,600
+2025-01-04,Kuala Lumpur,Facial,5,900
+2025-01-04,Kuala Lumpur,Laser,4,1800
+2025-01-04,Kuala Lumpur,Consultation,4,400
+2025-01-04,Penang,Facial,3,540
+2025-01-04,Penang,Laser,5,2250
+2025-01-04,Penang,Consultation,6,600
+2025-01-05,Selangor,Facial,3,540
+2025-01-05,Selangor,Laser,5,2250
+2025-01-05,Selangor,Consultation,7,700
+2025-01-05,Kuala Lumpur,Facial,2,360
+2025-01-05,Kuala Lumpur,Laser,1,450
+2025-01-05,Kuala Lumpur,Consultation,7,700
+2025-01-05,Penang,Facial,5,900
+2025-01-05,Penang,Laser,4,1800
+2025-01-05,Penang,Consultation,4,400
+2025-01-06,Selangor,Facial,4,720
+2025-01-06,Selangor,Laser,3,1350
+2025-01-06,Selangor,Consultation,2,200
+2025-01-06,Kuala Lumpur,Facial,5,900
+2025-01-06,Kuala Lumpur,Laser,5,2250
+2025-01-06,Kuala Lumpur,Consultation,5,500
+2025-01-06,Penang,Facial,4,720
+2025-01-06,Penang,Laser,3,1350
+2025-01-06,Penang,Consultation,10,1000
+2025-01-07,Selangor,Facial,8,1440
+2025-01-07,Selangor,Laser,6,2700
+2025-01-07,Selangor,Consultation,9,900
+2025-01-07,Kuala Lumpur,Facial,3,540
+2025-01-07,Kuala Lumpur,Laser,5,2250
+2025-01-07,Kuala Lumpur,Consultation,3,300
+2025-01-07,Penang,Facial,3,540
+2025-01-07,Penang,Laser,7,3150
+2025-01-07,Penang,Consultation,9,900
+2025-01-08,Selangor,Facial,7,1260
+2025-01-08,Selangor,Laser,3,1350
+2025-01-08,Selangor,Consultation,1,100
+2025-01-08,Kuala Lumpur,Facial,4,720
+2025-01-08,Kuala Lumpur,Laser,9,4050
+2025-01-08,Kuala Lumpur,Consultation,7,700
+2025-01-08,Penang,Facial,3,540
+2025-01-08,Penang,Laser,5,2250
+2025-01-08,Penang,Consultation,4,400
+2025-01-09,Selangor,Facial,5,900
+2025-01-09,Selangor,Laser,1,450
+2025-01-09,Selangor,Consultation,9,900
+2025-01-09,Kuala Lumpur,Facial,2,360
+2025-01-09,Kuala Lumpur,Laser,4,1800
+2025-01-09,Kuala Lumpur,Consultation,5,500
+2025-01-09,Penang,Facial,5,900
+2025-01-09,Penang,Laser,5,2250
+2025-01-09,Penang,Consultation,3,300
+2025-01-10,Selangor,Facial,3,540
+2025-01-10,Selangor,Laser,10,4500
+2025-01-10,Selangor,Consultation,2,200
+2025-01-10,Kuala Lumpur,Facial,3,540
+2025-01-10,Kuala Lumpur,Laser,6,2700
+2025-01-10,Kuala Lumpur,Consultation,5,500
+2025-01-10,Penang,Facial,3,540
+2025-01-10,Penang,Laser,3,1350
+2025-01-10,Penang,Consultation,4,400
+2025-01-11,Selangor,Facial,4,720
+2025-01-11,Selangor,Laser,6,2700
+2025-01-11,Selangor,Consultation,10,1000
+2025-01-11,Kuala Lumpur,Facial,8,1440
+2025-01-11,Kuala Lumpur,Laser,1,450
+2025-01-11,Kuala Lumpur,Consultation,4,400
+2025-01-11,Penang,Facial,4,720
+2025-01-11,Penang,Laser,6,2700
+2025-01-11,Penang,Consultation,9,900
+2025-01-12,Selangor,Facial,6,1080
+2025-01-12,Selangor,Laser,6,2700
+2025-01-12,Selangor,Consultation,6,600
+2025-01-12,Kuala Lumpur,Facial,10,1800
+2025-01-12,Kuala Lumpur,Laser,2,900
+2025-01-12,Kuala Lumpur,Consultation,12,1200
+2025-01-12,Penang,Facial,8,1440
+2025-01-12,Penang,Laser,6,2700
+2025-01-12,Penang,Consultation,7,700
+2025-01-13,Selangor,Facial,6,1080
+2025-01-13,Selangor,Laser,4,1800
+2025-01-13,Selangor,Consultation,6,600
+2025-01-13,Kuala Lumpur,Facial,3,540
+2025-01-13,Kuala Lumpur,Laser,5,2250
+2025-01-13,Kuala Lumpur,Consultation,4,400
+2025-01-13,Penang,Facial,7,1260
+2025-01-13,Penang,Laser,4,1800
+2025-01-13,Penang,Consultation,3,300
+2025-01-14,Selangor,Facial,3,540
+2025-01-14,Selangor,Laser,5,2250
+2025-01-14,Selangor,Consultation,4,400
+2025-01-14,Kuala Lumpur,Facial,5,900
+2025-01-14,Kuala Lumpur,Laser,5,2250
+2025-01-14,Kuala Lumpur,Consultation,8,800
+2025-01-14,Penang,Facial,4,720
+2025-01-14,Penang,Laser,4,1800
+2025-01-14,Penang,Consultation,3,300
+2025-01-15,Selangor,Facial,5,900
+2025-01-15,Selangor,Laser,6,2700
+2025-01-15,Selangor,Consultation,5,500
+2025-01-15,Kuala Lumpur,Facial,5,900
+2025-01-15,Kuala Lumpur,Laser,4,1800
+2025-01-15,Kuala Lumpur,Consultation,8,800
+2025-01-15,Penang,Facial,6,1080
+2025-01-15,Penang,Laser,5,2250
+2025-01-15,Penang,Consultation,4,400
+2025-01-16,Selangor,Facial,7,1260
+2025-01-16,Selangor,Laser,10,4500
+2025-01-16,Selangor,Consultation,0,0
+2025-01-16,Kuala Lumpur,Facial,3,540
+2025-01-16,Kuala Lumpur,Laser,7,3150
+2025-01-16,Kuala Lumpur,Consultation,6,600
+2025-01-16,Penang,Facial,4,720
+2025-01-16,Penang,Laser,7,3150
+2025-01-16,Penang,Consultation,9,900
+2025-01-17,Selangor,Facial,5,900
+2025-01-17,Selangor,Laser,5,2250
+2025-01-17,Selangor,Consultation,5,500
+2025-01-17,Kuala Lumpur,Facial,7,1260
+2025-01-17,Kuala Lumpur,Laser,6,2700
+2025-01-17,Kuala Lumpur,Consultation,7,700
+2025-01-17,Penang,Facial,12,2160
+2025-01-17,Penang,Laser,6,2700
+2025-01-17,Penang,Consultation,3,300
+2025-01-18,Selangor,Facial,5,900
+2025-01-18,Selangor,Laser,7,3150
+2025-01-18,Selangor,Consultation,5,500
+2025-01-18,Kuala Lumpur,Facial,5,900
+2025-01-18,Kuala Lumpur,Laser,5,2250
+2025-01-18,Kuala Lumpur,Consultation,3,300
+2025-01-18,Penang,Facial,5,900
+2025-01-18,Penang,Laser,4,1800
+2025-01-18,Penang,Consultation,2,200
+2025-01-19,Selangor,Facial,5,900
+2025-01-19,Selangor,Laser,7,3150
+2025-01-19,Selangor,Consultation,6,600
+2025-01-19,Kuala Lumpur,Facial,7,1260
+2025-01-19,Kuala Lumpur,Laser,7,3150
+2025-01-19,Kuala Lumpur,Consultation,4,400
+2025-01-19,Penang,Facial,5,900
+2025-01-19,Penang,Laser,4,1800
+2025-01-19,Penang,Consultation,10,1000
+2025-01-20,Selangor,Facial,2,360
+2025-01-20,Selangor,Laser,3,1350
+2025-01-20,Selangor,Consultation,2,200
+2025-01-20,Kuala Lumpur,Facial,5,900
+2025-01-20,Kuala Lumpur,Laser,4,1800
+2025-01-20,Kuala Lumpur,Consultation,7,700
+2025-01-20,Penang,Facial,4,720
+2025-01-20,Penang,Laser,5,2250
+2025-01-20,Penang,Consultation,7,700
+2025-01-21,Selangor,Facial,6,1080
+2025-01-21,Selangor,Laser,8,3600
+2025-01-21,Selangor,Consultation,8,800
+2025-01-21,Kuala Lumpur,Facial,7,1260
+2025-01-21,Kuala Lumpur,Laser,5,2250
+2025-01-21,Kuala Lumpur,Consultation,2,200
+2025-01-21,Penang,Facial,5,900
+2025-01-21,Penang,Laser,5,2250
+2025-01-21,Penang,Consultation,10,1000
+2025-01-22,Selangor,Facial,9,1620
+2025-01-22,Selangor,Laser,2,900
+2025-01-22,Selangor,Consultation,3,300
+2025-01-22,Kuala Lumpur,Facial,6,1080
+2025-01-22,Kuala Lumpur,Laser,5,2250
+2025-01-22,Kuala Lumpur,Consultation,3,300
+2025-01-22,Penang,Facial,6,1080
+2025-01-22,Penang,Laser,1,450
+2025-01-22,Penang,Consultation,6,600
+2025-01-23,Selangor,Facial,5,900
+2025-01-23,Selangor,Laser,5,2250
+2025-01-23,Selangor,Consultation,3,300
+2025-01-23,Kuala Lumpur,Facial,6,1080
+2025-01-23,Kuala Lumpur,Laser,3,1350
+2025-01-23,Kuala Lumpur,Consultation,4,400
+2025-01-23,Penang,Facial,4,720
+2025-01-23,Penang,Laser,4,1800
+2025-01-23,Penang,Consultation,4,400
+2025-01-24,Selangor,Facial,1,180
+2025-01-24,Selangor,Laser,7,3150
+2025-01-24,Selangor,Consultation,6,600
+2025-01-24,Kuala Lumpur,Facial,7,1260
+2025-01-24,Kuala Lumpur,Laser,5,2250
+2025-01-24,Kuala Lumpur,Consultation,6,600
+2025-01-24,Penang,Facial,9,1620
+2025-01-24,Penang,Laser,5,2250
+2025-01-24,Penang,Consultation,6,600
+2025-01-25,Selangor,Facial,4,720
+2025-01-25,Selangor,Laser,3,1350
+2025-01-25,Selangor,Consultation,6,600
+2025-01-25,Kuala Lumpur,Facial,3,540
+2025-01-25,Kuala Lumpur,Laser,6,2700
+2025-01-25,Kuala Lumpur,Consultation,6,600
+2025-01-25,Penang,Facial,4,720
+2025-01-25,Penang,Laser,5,2250
+2025-01-25,Penang,Consultation,3,300
+2025-01-26,Selangor,Facial,6,1080
+2025-01-26,Selangor,Laser,7,3150
+2025-01-26,Selangor,Consultation,10,1000
+2025-01-26,Kuala Lumpur,Facial,6,1080
+2025-01-26,Kuala Lumpur,Laser,10,4500
+2025-01-26,Kuala Lumpur,Consultation,4,400
+2025-01-26,Penang,Facial,10,1800
+2025-01-26,Penang,Laser,4,1800
+2025-01-26,Penang,Consultation,3,300
+2025-01-27,Selangor,Facial,3,540
+2025-01-27,Selangor,Laser,4,1800
+2025-01-27,Selangor,Consultation,4,400
+2025-01-27,Kuala Lumpur,Facial,9,1620
+2025-01-27,Kuala Lumpur,Laser,3,1350
+2025-01-27,Kuala Lumpur,Consultation,4,400
+2025-01-27,Penang,Facial,2,360
+2025-01-27,Penang,Laser,5,2250
+2025-01-27,Penang,Consultation,4,400
+2025-01-28,Selangor,Facial,9,1620
+2025-01-28,Selangor,Laser,4,1800
+2025-01-28,Selangor,Consultation,3,300
+2025-01-28,Kuala Lumpur,Facial,2,360
+2025-01-28,Kuala Lumpur,Laser,2,900
+2025-01-28,Kuala Lumpur,Consultation,5,500
+2025-01-28,Penang,Facial,4,720
+2025-01-28,Penang,Laser,7,3150
+2025-01-28,Penang,Consultation,5,500
+2025-01-29,Selangor,Facial,4,720
+2025-01-29,Selangor,Laser,0,0
+2025-01-29,Selangor,Consultation,6,600
+2025-01-29,Kuala Lumpur,Facial,3,540
+2025-01-29,Kuala Lumpur,Laser,4,1800
+2025-01-29,Kuala Lumpur,Consultation,5,500
+2025-01-29,Penang,Facial,5,900
+2025-01-29,Penang,Laser,7,3150
+2025-01-29,Penang,Consultation,5,500
+2025-01-30,Selangor,Facial,1,180
+2025-01-30,Selangor,Laser,3,1350
+2025-01-30,Selangor,Consultation,4,400
+2025-01-30,Kuala Lumpur,Facial,10,1800
+2025-01-30,Kuala Lumpur,Laser,4,1800
+2025-01-30,Kuala Lumpur,Consultation,4,400
+2025-01-30,Penang,Facial,3,540
+2025-01-30,Penang,Laser,6,2700
+2025-01-30,Penang,Consultation,4,400
+2025-01-31,Selangor,Facial,8,1440
+2025-01-31,Selangor,Laser,6,2700
+2025-01-31,Selangor,Consultation,6,600
+2025-01-31,Kuala Lumpur,Facial,2,360
+2025-01-31,Kuala Lumpur,Laser,3,1350
+2025-01-31,Kuala Lumpur,Consultation,6,600
+2025-01-31,Penang,Facial,2,360
+2025-01-31,Penang,Laser,2,900
+2025-01-31,Penang,Consultation,5,500
+2025-02-01,Selangor,Facial,5,900
+2025-02-01,Selangor,Laser,8,3600
+2025-02-01,Selangor,Consultation,2,200
+2025-02-01,Kuala Lumpur,Facial,3,540
+2025-02-01,Kuala Lumpur,Laser,7,3150
+2025-02-01,Kuala Lumpur,Consultation,6,600
+2025-02-01,Penang,Facial,7,1260
+2025-02-01,Penang,Laser,2,900
+2025-02-01,Penang,Consultation,3,300
+2025-02-02,Selangor,Facial,4,720
+2025-02-02,Selangor,Laser,6,2700
+2025-02-02,Selangor,Consultation,2,200
+2025-02-02,Kuala Lumpur,Facial,2,360
+2025-02-02,Kuala Lumpur,Laser,4,1800
+2025-02-02,Kuala Lumpur,Consultation,7,700
+2025-02-02,Penang,Facial,5,900
+2025-02-02,Penang,Laser,6,2700
+2025-02-02,Penang,Consultation,8,800
+2025-02-03,Selangor,Facial,4,720
+2025-02-03,Selangor,Laser,5,2250
+2025-02-03,Selangor,Consultation,7,700
+2025-02-03,Kuala Lumpur,Facial,6,1080
+2025-02-03,Kuala Lumpur,Laser,8,3600
+2025-02-03,Kuala Lumpur,Consultation,8,800
+2025-02-03,Penang,Facial,1,180
+2025-02-03,Penang,Laser,3,1350
+2025-02-03,Penang,Consultation,2,200
+2025-02-04,Selangor,Facial,6,1080
+2025-02-04,Selangor,Laser,3,1350
+2025-02-04,Selangor,Consultation,3,300
+2025-02-04,Kuala Lumpur,Facial,5,900
+2025-02-04,Kuala Lumpur,Laser,5,2250
+2025-02-04,Kuala Lumpur,Consultation,5,500
+2025-02-04,Penang,Facial,5,900
+2025-02-04,Penang,Laser,4,1800
+2025-02-04,Penang,Consultation,4,400
+2025-02-05,Selangor,Facial,4,720
+2025-02-05,Selangor,Laser,6,2700
+2025-02-05,Selangor,Consultation,4,400
+2025-02-05,Kuala Lumpur,Facial,1,180
+2025-02-05,Kuala Lumpur,Laser,8,3600
+2025-02-05,Kuala Lumpur,Consultation,1,100
+2025-02-05,Penang,Facial,2,360
+2025-02-05,Penang,Laser,6,2700
+2025-02-05,Penang,Consultation,5,500
+2025-02-06,Selangor,Facial,5,900
+2025-02-06,Selangor,Laser,4,1800
+2025-02-06,Selangor,Consultation,5,500
+2025-02-06,Kuala Lumpur,Facial,8,1440
+2025-02-06,Kuala Lumpur,Laser,1,450
+2025-02-06,Kuala Lumpur,Consultation,4,400
+2025-02-06,Penang,Facial,8,1440
+2025-02-06,Penang,Laser,0,0
+2025-02-06,Penang,Consultation,8,800
+2025-02-07,Selangor,Facial,6,1080
+2025-02-07,Selangor,Laser,7,3150
+2025-02-07,Selangor,Consultation,2,200
+2025-02-07,Kuala Lumpur,Facial,3,540
+2025-02-07,Kuala Lumpur,Laser,7,3150
+2025-02-07,Kuala Lumpur,Consultation,4,400
+2025-02-07,Penang,Facial,10,1800
+2025-02-07,Penang,Laser,7,3150
+2025-02-07,Penang,Consultation,4,400
+2025-02-08,Selangor,Facial,7,1260
+2025-02-08,Selangor,Laser,4,1800
+2025-02-08,Selangor,Consultation,4,400
+2025-02-08,Kuala Lumpur,Facial,9,1620
+2025-02-08,Kuala Lumpur,Laser,4,1800
+2025-02-08,Kuala Lumpur,Consultation,2,200
+2025-02-08,Penang,Facial,4,720
+2025-02-08,Penang,Laser,9,4050
+2025-02-08,Penang,Consultation,6,600
+2025-02-09,Selangor,Facial,3,540
+2025-02-09,Selangor,Laser,3,1350
+2025-02-09,Selangor,Consultation,6,600
+2025-02-09,Kuala Lumpur,Facial,6,1080
+2025-02-09,Kuala Lumpur,Laser,8,3600
+2025-02-09,Kuala Lumpur,Consultation,4,400
+2025-02-09,Penang,Facial,1,180
+2025-02-09,Penang,Laser,5,2250
+2025-02-09,Penang,Consultation,4,400
+2025-02-10,Selangor,Facial,4,720
+2025-02-10,Selangor,Laser,2,900
+2025-02-10,Selangor,Consultation,8,800
+2025-02-10,Kuala Lumpur,Facial,2,360
+2025-02-10,Kuala Lumpur,Laser,3,1350
+2025-02-10,Kuala Lumpur,Consultation,6,600
+2025-02-10,Penang,Facial,4,720
+2025-02-10,Penang,Laser,4,1800
+2025-02-10,Penang,Consultation,2,200
+2025-02-11,Selangor,Facial,3,540
+2025-02-11,Selangor,Laser,3,1350
+2025-02-11,Selangor,Consultation,6,600
+2025-02-11,Kuala Lumpur,Facial,6,1080
+2025-02-11,Kuala Lumpur,Laser,7,3150
+2025-02-11,Kuala Lumpur,Consultation,6,600
+2025-02-11,Penang,Facial,6,1080
+2025-02-11,Penang,Laser,6,2700
+2025-02-11,Penang,Consultation,6,600
+2025-02-12,Selangor,Facial,3,540
+2025-02-12,Selangor,Laser,4,1800
+2025-02-12,Selangor,Consultation,4,400
+2025-02-12,Kuala Lumpur,Facial,3,540
+2025-02-12,Kuala Lumpur,Laser,5,2250
+2025-02-12,Kuala Lumpur,Consultation,11,1100
+2025-02-12,Penang,Facial,9,1620
+2025-02-12,Penang,Laser,8,3600
+2025-02-12,Penang,Consultation,2,200
+2025-02-13,Selangor,Facial,3,540
+2025-02-13,Selangor,Laser,3,1350
+2025-02-13,Selangor,Consultation,4,400
+2025-02-13,Kuala Lumpur,Facial,3,540
+2025-02-13,Kuala Lumpur,Laser,4,1800
+2025-02-13,Kuala Lumpur,Consultation,7,700
+2025-02-13,Penang,Facial,9,1620
+2025-02-13,Penang,Laser,7,3150
+2025-02-13,Penang,Consultation,4,400
+2025-02-14,Selangor,Facial,7,1260
+2025-02-14,Selangor,Laser,6,2700
+2025-02-14,Selangor,Consultation,5,500
+2025-02-14,Kuala Lumpur,Facial,4,720
+2025-02-14,Kuala Lumpur,Laser,6,2700
+2025-02-14,Kuala Lumpur,Consultation,4,400
+2025-02-14,Penang,Facial,6,1080
+2025-02-14,Penang,Laser,1,450
+2025-02-14,Penang,Consultation,9,900
+2025-02-15,Selangor,Facial,3,540
+2025-02-15,Selangor,Laser,8,3600
+2025-02-15,Selangor,Consultation,4,400
+2025-02-15,Kuala Lumpur,Facial,9,1620
+2025-02-15,Kuala Lumpur,Laser,6,2700
+2025-02-15,Kuala Lumpur,Consultation,4,400
+2025-02-15,Penang,Facial,6,1080
+2025-02-15,Penang,Laser,4,1800
+2025-02-15,Penang,Consultation,4,400
+2025-02-16,Selangor,Facial,9,1620
+2025-02-16,Selangor,Laser,4,1800
+2025-02-16,Selangor,Consultation,7,700
+2025-02-16,Kuala Lumpur,Facial,3,540
+2025-02-16,Kuala Lumpur,Laser,3,1350
+2025-02-16,Kuala Lumpur,Consultation,8,800
+2025-02-16,Penang,Facial,8,1440
+2025-02-16,Penang,Laser,6,2700
+2025-02-16,Penang,Consultation,4,400
+2025-02-17,Selangor,Facial,4,720
+2025-02-17,Selangor,Laser,5,2250
+2025-02-17,Selangor,Consultation,7,700
+2025-02-17,Kuala Lumpur,Facial,6,1080
+2025-02-17,Kuala Lumpur,Laser,7,3150
+2025-02-17,Kuala Lumpur,Consultation,3,300
+2025-02-17,Penang,Facial,7,1260
+2025-02-17,Penang,Laser,2,900
+2025-02-17,Penang,Consultation,3,300
+2025-02-18,Selangor,Facial,6,1080
+2025-02-18,Selangor,Laser,6,2700
+2025-02-18,Selangor,Consultation,5,500
+2025-02-18,Kuala Lumpur,Facial,5,900
+2025-02-18,Kuala Lumpur,Laser,3,1350
+2025-02-18,Kuala Lumpur,Consultation,3,300
+2025-02-18,Penang,Facial,6,1080
+2025-02-18,Penang,Laser,9,4050
+2025-02-18,Penang,Consultation,7,700
+2025-02-19,Selangor,Facial,3,540
+2025-02-19,Selangor,Laser,9,4050
+2025-02-19,Selangor,Consultation,8,800
+2025-02-19,Kuala Lumpur,Facial,5,900
+2025-02-19,Kuala Lumpur,Laser,4,1800
+2025-02-19,Kuala Lumpur,Consultation,4,400
+2025-02-19,Penang,Facial,2,360
+2025-02-19,Penang,Laser,4,1800
+2025-02-19,Penang,Consultation,3,300
+2025-02-20,Selangor,Facial,6,1080
+2025-02-20,Selangor,Laser,11,4950
+2025-02-20,Selangor,Consultation,5,500
+2025-02-20,Kuala Lumpur,Facial,7,1260
+2025-02-20,Kuala Lumpur,Laser,3,1350
+2025-02-20,Kuala Lumpur,Consultation,1,100
+2025-02-20,Penang,Facial,6,1080
+2025-02-20,Penang,Laser,9,4050
+2025-02-20,Penang,Consultation,9,900
+2025-02-21,Selangor,Facial,5,900
+2025-02-21,Selangor,Laser,4,1800
+2025-02-21,Selangor,Consultation,6,600
+2025-02-21,Kuala Lumpur,Facial,11,1980
+2025-02-21,Kuala Lumpur,Laser,5,2250
+2025-02-21,Kuala Lumpur,Consultation,4,400
+2025-02-21,Penang,Facial,3,540
+2025-02-21,Penang,Laser,5,2250
+2025-02-21,Penang,Consultation,7,700
+2025-02-22,Selangor,Facial,7,1260
+2025-02-22,Selangor,Laser,3,1350
+2025-02-22,Selangor,Consultation,0,0
+2025-02-22,Kuala Lumpur,Facial,6,1080
+2025-02-22,Kuala Lumpur,Laser,5,2250
+2025-02-22,Kuala Lumpur,Consultation,6,600
+2025-02-22,Penang,Facial,7,1260
+2025-02-22,Penang,Laser,3,1350
+2025-02-22,Penang,Consultation,6,600
+2025-02-23,Selangor,Facial,7,1260
+2025-02-23,Selangor,Laser,7,3150
+2025-02-23,Selangor,Consultation,6,600
+2025-02-23,Kuala Lumpur,Facial,4,720
+2025-02-23,Kuala Lumpur,Laser,1,450
+2025-02-23,Kuala Lumpur,Consultation,5,500
+2025-02-23,Penang,Facial,5,900
+2025-02-23,Penang,Laser,4,1800
+2025-02-23,Penang,Consultation,7,700
+2025-02-24,Selangor,Facial,4,720
+2025-02-24,Selangor,Laser,5,2250
+2025-02-24,Selangor,Consultation,4,400
+2025-02-24,Kuala Lumpur,Facial,1,180
+2025-02-24,Kuala Lumpur,Laser,3,1350
+2025-02-24,Kuala Lumpur,Consultation,2,200
+2025-02-24,Penang,Facial,5,900
+2025-02-24,Penang,Laser,4,1800
+2025-02-24,Penang,Consultation,5,500
+2025-02-25,Selangor,Facial,5,900
+2025-02-25,Selangor,Laser,5,2250
+2025-02-25,Selangor,Consultation,5,500
+2025-02-25,Kuala Lumpur,Facial,5,900
+2025-02-25,Kuala Lumpur,Laser,2,900
+2025-02-25,Kuala Lumpur,Consultation,8,800
+2025-02-25,Penang,Facial,4,720
+2025-02-25,Penang,Laser,7,3150
+2025-02-25,Penang,Consultation,9,900
+2025-02-26,Selangor,Facial,3,540
+2025-02-26,Selangor,Laser,1,450
+2025-02-26,Selangor,Consultation,2,200
+2025-02-26,Kuala Lumpur,Facial,7,1260
+2025-02-26,Kuala Lumpur,Laser,7,3150
+2025-02-26,Kuala Lumpur,Consultation,4,400
+2025-02-26,Penang,Facial,7,1260
+2025-02-26,Penang,Laser,6,2700
+2025-02-26,Penang,Consultation,6,600
+2025-02-27,Selangor,Facial,1,180
+2025-02-27,Selangor,Laser,4,1800
+2025-02-27,Selangor,Consultation,4,400
+2025-02-27,Kuala Lumpur,Facial,4,720
+2025-02-27,Kuala Lumpur,Laser,5,2250
+2025-02-27,Kuala Lumpur,Consultation,2,200
+2025-02-27,Penang,Facial,4,720
+2025-02-27,Penang,Laser,3,1350
+2025-02-27,Penang,Consultation,3,300
+2025-02-28,Selangor,Facial,4,720
+2025-02-28,Selangor,Laser,3,1350
+2025-02-28,Selangor,Consultation,6,600
+2025-02-28,Kuala Lumpur,Facial,3,540
+2025-02-28,Kuala Lumpur,Laser,4,1800
+2025-02-28,Kuala Lumpur,Consultation,8,800
+2025-02-28,Penang,Facial,11,1980
+2025-02-28,Penang,Laser,4,1800
+2025-02-28,Penang,Consultation,2,200
+2025-03-01,Selangor,Facial,5,900
+2025-03-01,Selangor,Laser,5,2250
+2025-03-01,Selangor,Consultation,2,200
+2025-03-01,Kuala Lumpur,Facial,7,1260
+2025-03-01,Kuala Lumpur,Laser,6,2700
+2025-03-01,Kuala Lumpur,Consultation,5,500
+2025-03-01,Penang,Facial,7,1260
+2025-03-01,Penang,Laser,8,3600
+2025-03-01,Penang,Consultation,2,200
+2025-03-02,Selangor,Facial,4,720
+2025-03-02,Selangor,Laser,3,1350
+2025-03-02,Selangor,Consultation,7,700
+2025-03-02,Kuala Lumpur,Facial,2,360
+2025-03-02,Kuala Lumpur,Laser,6,2700
+2025-03-02,Kuala Lumpur,Consultation,7,700
+2025-03-02,Penang,Facial,6,1080
+2025-03-02,Penang,Laser,9,4050
+2025-03-02,Penang,Consultation,3,300
+2025-03-03,Selangor,Facial,1,180
+2025-03-03,Selangor,Laser,11,4950
+2025-03-03,Selangor,Consultation,4,400
+2025-03-03,Kuala Lumpur,Facial,1,180
+2025-03-03,Kuala Lumpur,Laser,3,1350
+2025-03-03,Kuala Lumpur,Consultation,2,200
+2025-03-03,Penang,Facial,6,1080
+2025-03-03,Penang,Laser,7,3150
+2025-03-03,Penang,Consultation,6,600
+2025-03-04,Selangor,Facial,2,360
+2025-03-04,Selangor,Laser,5,2250
+2025-03-04,Selangor,Consultation,10,1000
+2025-03-04,Kuala Lumpur,Facial,4,720
+2025-03-04,Kuala Lumpur,Laser,2,900
+2025-03-04,Kuala Lumpur,Consultation,3,300
+2025-03-04,Penang,Facial,6,1080
+2025-03-04,Penang,Laser,9,4050
+2025-03-04,Penang,Consultation,6,600
+2025-03-05,Selangor,Facial,3,540
+2025-03-05,Selangor,Laser,3,1350
+2025-03-05,Selangor,Consultation,7,700
+2025-03-05,Kuala Lumpur,Facial,7,1260
+2025-03-05,Kuala Lumpur,Laser,5,2250
+2025-03-05,Kuala Lumpur,Consultation,3,300
+2025-03-05,Penang,Facial,5,900
+2025-03-05,Penang,Laser,2,900
+2025-03-05,Penang,Consultation,12,1200
+2025-03-06,Selangor,Facial,5,900
+2025-03-06,Selangor,Laser,4,1800
+2025-03-06,Selangor,Consultation,6,600
+2025-03-06,Kuala Lumpur,Facial,6,1080
+2025-03-06,Kuala Lumpur,Laser,3,1350
+2025-03-06,Kuala Lumpur,Consultation,7,700
+2025-03-06,Penang,Facial,4,720
+2025-03-06,Penang,Laser,4,1800
+2025-03-06,Penang,Consultation,2,200
+2025-03-07,Selangor,Facial,5,900
+2025-03-07,Selangor,Laser,4,1800
+2025-03-07,Selangor,Consultation,5,500
+2025-03-07,Kuala Lumpur,Facial,4,720
+2025-03-07,Kuala Lumpur,Laser,5,2250
+2025-03-07,Kuala Lumpur,Consultation,2,200
+2025-03-07,Penang,Facial,6,1080
+2025-03-07,Penang,Laser,3,1350
+2025-03-07,Penang,Consultation,2,200
+2025-03-08,Selangor,Facial,7,1260
+2025-03-08,Selangor,Laser,5,2250
+2025-03-08,Selangor,Consultation,6,600
+2025-03-08,Kuala Lumpur,Facial,3,540
+2025-03-08,Kuala Lumpur,Laser,3,1350
+2025-03-08,Kuala Lumpur,Consultation,6,600
+2025-03-08,Penang,Facial,8,1440
+2025-03-08,Penang,Laser,4,1800
+2025-03-08,Penang,Consultation,5,500
+2025-03-09,Selangor,Facial,11,1980
+2025-03-09,Selangor,Laser,7,3150
+2025-03-09,Selangor,Consultation,4,400
+2025-03-09,Kuala Lumpur,Facial,2,360
+2025-03-09,Kuala Lumpur,Laser,4,1800
+2025-03-09,Kuala Lumpur,Consultation,5,500
+2025-03-09,Penang,Facial,2,360
+2025-03-09,Penang,Laser,3,1350
+2025-03-09,Penang,Consultation,11,1100
+2025-03-10,Selangor,Facial,9,1620
+2025-03-10,Selangor,Laser,11,4950
+2025-03-10,Selangor,Consultation,3,300
+2025-03-10,Kuala Lumpur,Facial,10,1800
+2025-03-10,Kuala Lumpur,Laser,2,900
+2025-03-10,Kuala Lumpur,Consultation,4,400
+2025-03-10,Penang,Facial,4,720
+2025-03-10,Penang,Laser,4,1800
+2025-03-10,Penang,Consultation,2,200
+2025-03-11,Selangor,Facial,6,1080
+2025-03-11,Selangor,Laser,6,2700
+2025-03-11,Selangor,Consultation,7,700
+2025-03-11,Kuala Lumpur,Facial,7,1260
+2025-03-11,Kuala Lumpur,Laser,2,900
+2025-03-11,Kuala Lumpur,Consultation,9,900
+2025-03-11,Penang,Facial,6,1080
+2025-03-11,Penang,Laser,1,450
+2025-03-11,Penang,Consultation,6,600
+2025-03-12,Selangor,Facial,4,720
+2025-03-12,Selangor,Laser,3,1350
+2025-03-12,Selangor,Consultation,0,0
+2025-03-12,Kuala Lumpur,Facial,6,1080
+2025-03-12,Kuala Lumpur,Laser,4,1800
+2025-03-12,Kuala Lumpur,Consultation,1,100
+2025-03-12,Penang,Facial,4,720
+2025-03-12,Penang,Laser,4,1800
+2025-03-12,Penang,Consultation,5,500
+2025-03-13,Selangor,Facial,2,360
+2025-03-13,Selangor,Laser,5,2250
+2025-03-13,Selangor,Consultation,2,200
+2025-03-13,Kuala Lumpur,Facial,1,180
+2025-03-13,Kuala Lumpur,Laser,2,900
+2025-03-13,Kuala Lumpur,Consultation,4,400
+2025-03-13,Penang,Facial,8,1440
+2025-03-13,Penang,Laser,3,1350
+2025-03-13,Penang,Consultation,5,500
+2025-03-14,Selangor,Facial,3,540
+2025-03-14,Selangor,Laser,5,2250
+2025-03-14,Selangor,Consultation,4,400
+2025-03-14,Kuala Lumpur,Facial,7,1260
+2025-03-14,Kuala Lumpur,Laser,7,3150
+2025-03-14,Kuala Lumpur,Consultation,6,600
+2025-03-14,Penang,Facial,9,1620
+2025-03-14,Penang,Laser,6,2700
+2025-03-14,Penang,Consultation,3,300
+2025-03-15,Selangor,Facial,6,1080
+2025-03-15,Selangor,Laser,5,2250
+2025-03-15,Selangor,Consultation,4,400
+2025-03-15,Kuala Lumpur,Facial,10,1800
+2025-03-15,Kuala Lumpur,Laser,3,1350
+2025-03-15,Kuala Lumpur,Consultation,4,400
+2025-03-15,Penang,Facial,5,900
+2025-03-15,Penang,Laser,6,2700
+2025-03-15,Penang,Consultation,4,400
+2025-03-16,Selangor,Facial,7,1260
+2025-03-16,Selangor,Laser,3,1350
+2025-03-16,Selangor,Consultation,4,400
+2025-03-16,Kuala Lumpur,Facial,3,540
+2025-03-16,Kuala Lumpur,Laser,7,3150
+2025-03-16,Kuala Lumpur,Consultation,6,600
+2025-03-16,Penang,Facial,6,1080
+2025-03-16,Penang,Laser,5,2250
+2025-03-16,Penang,Consultation,6,600
+2025-03-17,Selangor,Facial,9,1620
+2025-03-17,Selangor,Laser,3,1350
+2025-03-17,Selangor,Consultation,4,400
+2025-03-17,Kuala Lumpur,Facial,5,900
+2025-03-17,Kuala Lumpur,Laser,7,3150
+2025-03-17,Kuala Lumpur,Consultation,4,400
+2025-03-17,Penang,Facial,6,1080
+2025-03-17,Penang,Laser,4,1800
+2025-03-17,Penang,Consultation,4,400
+2025-03-18,Selangor,Facial,9,1620
+2025-03-18,Selangor,Laser,5,2250
+2025-03-18,Selangor,Consultation,3,300
+2025-03-18,Kuala Lumpur,Facial,3,540
+2025-03-18,Kuala Lumpur,Laser,4,1800
+2025-03-18,Kuala Lumpur,Consultation,6,600
+2025-03-18,Penang,Facial,6,1080
+2025-03-18,Penang,Laser,4,1800
+2025-03-18,Penang,Consultation,3,300
+2025-03-19,Selangor,Facial,4,720
+2025-03-19,Selangor,Laser,5,2250
+2025-03-19,Selangor,Consultation,3,300
+2025-03-19,Kuala Lumpur,Facial,4,720
+2025-03-19,Kuala Lumpur,Laser,4,1800
+2025-03-19,Kuala Lumpur,Consultation,10,1000
+2025-03-19,Penang,Facial,4,720
+2025-03-19,Penang,Laser,8,3600
+2025-03-19,Penang,Consultation,6,600
+2025-03-20,Selangor,Facial,3,540
+2025-03-20,Selangor,Laser,3,1350
+2025-03-20,Selangor,Consultation,3,300
+2025-03-20,Kuala Lumpur,Facial,7,1260
+2025-03-20,Kuala Lumpur,Laser,4,1800
+2025-03-20,Kuala Lumpur,Consultation,4,400
+2025-03-20,Penang,Facial,5,900
+2025-03-20,Penang,Laser,5,2250
+2025-03-20,Penang,Consultation,4,400
+2025-03-21,Selangor,Facial,4,720
+2025-03-21,Selangor,Laser,7,3150
+2025-03-21,Selangor,Consultation,9,900
+2025-03-21,Kuala Lumpur,Facial,2,360
+2025-03-21,Kuala Lumpur,Laser,4,1800
+2025-03-21,Kuala Lumpur,Consultation,4,400
+2025-03-21,Penang,Facial,3,540
+2025-03-21,Penang,Laser,5,2250
+2025-03-21,Penang,Consultation,5,500
+2025-03-22,Selangor,Facial,4,720
+2025-03-22,Selangor,Laser,7,3150
+2025-03-22,Selangor,Consultation,6,600
+2025-03-22,Kuala Lumpur,Facial,4,720
+2025-03-22,Kuala Lumpur,Laser,7,3150
+2025-03-22,Kuala Lumpur,Consultation,0,0
+2025-03-22,Penang,Facial,3,540
+2025-03-22,Penang,Laser,4,1800
+2025-03-22,Penang,Consultation,6,600
+2025-03-23,Selangor,Facial,7,1260
+2025-03-23,Selangor,Laser,1,450
+2025-03-23,Selangor,Consultation,8,800
+2025-03-23,Kuala Lumpur,Facial,7,1260
+2025-03-23,Kuala Lumpur,Laser,6,2700
+2025-03-23,Kuala Lumpur,Consultation,4,400
+2025-03-23,Penang,Facial,10,1800
+2025-03-23,Penang,Laser,8,3600
+2025-03-23,Penang,Consultation,7,700
+2025-03-24,Selangor,Facial,7,1260
+2025-03-24,Selangor,Laser,5,2250
+2025-03-24,Selangor,Consultation,3,300
+2025-03-24,Kuala Lumpur,Facial,4,720
+2025-03-24,Kuala Lumpur,Laser,5,2250
+2025-03-24,Kuala Lumpur,Consultation,5,500
+2025-03-24,Penang,Facial,5,900
+2025-03-24,Penang,Laser,2,900
+2025-03-24,Penang,Consultation,10,1000
+2025-03-25,Selangor,Facial,9,1620
+2025-03-25,Selangor,Laser,8,3600
+2025-03-25,Selangor,Consultation,8,800
+2025-03-25,Kuala Lumpur,Facial,4,720
+2025-03-25,Kuala Lumpur,Laser,12,5400
+2025-03-25,Kuala Lumpur,Consultation,3,300
+2025-03-25,Penang,Facial,5,900
+2025-03-25,Penang,Laser,4,1800
+2025-03-25,Penang,Consultation,11,1100
+2025-03-26,Selangor,Facial,7,1260
+2025-03-26,Selangor,Laser,8,3600
+2025-03-26,Selangor,Consultation,3,300
+2025-03-26,Kuala Lumpur,Facial,2,360
+2025-03-26,Kuala Lumpur,Laser,4,1800
+2025-03-26,Kuala Lumpur,Consultation,6,600
+2025-03-26,Penang,Facial,6,1080
+2025-03-26,Penang,Laser,6,2700
+2025-03-26,Penang,Consultation,6,600
+2025-03-27,Selangor,Facial,5,900
+2025-03-27,Selangor,Laser,5,2250
+2025-03-27,Selangor,Consultation,2,200
+2025-03-27,Kuala Lumpur,Facial,7,1260
+2025-03-27,Kuala Lumpur,Laser,7,3150
+2025-03-27,Kuala Lumpur,Consultation,4,400
+2025-03-27,Penang,Facial,6,1080
+2025-03-27,Penang,Laser,3,1350
+2025-03-27,Penang,Consultation,5,500
+2025-03-28,Selangor,Facial,7,1260
+2025-03-28,Selangor,Laser,5,2250
+2025-03-28,Selangor,Consultation,2,200
+2025-03-28,Kuala Lumpur,Facial,7,1260
+2025-03-28,Kuala Lumpur,Laser,5,2250
+2025-03-28,Kuala Lumpur,Consultation,7,700
+2025-03-28,Penang,Facial,4,720
+2025-03-28,Penang,Laser,1,450
+2025-03-28,Penang,Consultation,4,400
+2025-03-29,Selangor,Facial,6,1080
+2025-03-29,Selangor,Laser,7,3150
+2025-03-29,Selangor,Consultation,5,500
+2025-03-29,Kuala Lumpur,Facial,9,1620
+2025-03-29,Kuala Lumpur,Laser,6,2700
+2025-03-29,Kuala Lumpur,Consultation,4,400
+2025-03-29,Penang,Facial,5,900
+2025-03-29,Penang,Laser,10,4500
+2025-03-29,Penang,Consultation,5,500
+2025-03-30,Selangor,Facial,6,1080
+2025-03-30,Selangor,Laser,6,2700
+2025-03-30,Selangor,Consultation,5,500
+2025-03-30,Kuala Lumpur,Facial,7,1260
+2025-03-30,Kuala Lumpur,Laser,5,2250
+2025-03-30,Kuala Lumpur,Consultation,6,600
+2025-03-30,Penang,Facial,5,900
+2025-03-30,Penang,Laser,8,3600
+2025-03-30,Penang,Consultation,4,400
+2025-03-31,Selangor,Facial,7,1260
+2025-03-31,Selangor,Laser,3,1350
+2025-03-31,Selangor,Consultation,5,500
+2025-03-31,Kuala Lumpur,Facial,5,900
+2025-03-31,Kuala Lumpur,Laser,8,3600
+2025-03-31,Kuala Lumpur,Consultation,5,500
+2025-03-31,Penang,Facial,7,1260
+2025-03-31,Penang,Laser,4,1800
+2025-03-31,Penang,Consultation,6,600
+2025-04-01,Selangor,Facial,7,1260
+2025-04-01,Selangor,Laser,6,2700
+2025-04-01,Selangor,Consultation,7,700
+2025-04-01,Kuala Lumpur,Facial,4,720
+2025-04-01,Kuala Lumpur,Laser,5,2250
+2025-04-01,Kuala Lumpur,Consultation,8,800
+2025-04-01,Penang,Facial,3,540
+2025-04-01,Penang,Laser,3,1350
+2025-04-01,Penang,Consultation,8,800
+2025-04-02,Selangor,Facial,4,720
+2025-04-02,Selangor,Laser,3,1350
+2025-04-02,Selangor,Consultation,4,400
+2025-04-02,Kuala Lumpur,Facial,2,360
+2025-04-02,Kuala Lumpur,Laser,6,2700
+2025-04-02,Kuala Lumpur,Consultation,5,500
+2025-04-02,Penang,Facial,3,540
+2025-04-02,Penang,Laser,6,2700
+2025-04-02,Penang,Consultation,4,400
+2025-04-03,Selangor,Facial,7,1260
+2025-04-03,Selangor,Laser,7,3150
+2025-04-03,Selangor,Consultation,6,600
+2025-04-03,Kuala Lumpur,Facial,7,1260
+2025-04-03,Kuala Lumpur,Laser,5,2250
+2025-04-03,Kuala Lumpur,Consultation,3,300
+2025-04-03,Penang,Facial,2,360
+2025-04-03,Penang,Laser,4,1800
+2025-04-03,Penang,Consultation,2,200
+2025-04-04,Selangor,Facial,4,720
+2025-04-04,Selangor,Laser,6,2700
+2025-04-04,Selangor,Consultation,4,400
+2025-04-04,Kuala Lumpur,Facial,7,1260
+2025-04-04,Kuala Lumpur,Laser,4,1800
+2025-04-04,Kuala Lumpur,Consultation,8,800
+2025-04-04,Penang,Facial,3,540
+2025-04-04,Penang,Laser,6,2700
+2025-04-04,Penang,Consultation,7,700
+2025-04-05,Selangor,Facial,5,900
+2025-04-05,Selangor,Laser,5,2250
+2025-04-05,Selangor,Consultation,4,400
+2025-04-05,Kuala Lumpur,Facial,2,360
+2025-04-05,Kuala Lumpur,Laser,6,2700
+2025-04-05,Kuala Lumpur,Consultation,3,300
+2025-04-05,Penang,Facial,4,720
+2025-04-05,Penang,Laser,7,3150
+2025-04-05,Penang,Consultation,10,1000
+2025-04-06,Selangor,Facial,8,1440
+2025-04-06,Selangor,Laser,5,2250
+2025-04-06,Selangor,Consultation,7,700
+2025-04-06,Kuala Lumpur,Facial,6,1080
+2025-04-06,Kuala Lumpur,Laser,9,4050
+2025-04-06,Kuala Lumpur,Consultation,2,200
+2025-04-06,Penang,Facial,5,900
+2025-04-06,Penang,Laser,3,1350
+2025-04-06,Penang,Consultation,3,300
+2025-04-07,Selangor,Facial,7,1260
+2025-04-07,Selangor,Laser,7,3150
+2025-04-07,Selangor,Consultation,4,400
+2025-04-07,Kuala Lumpur,Facial,3,540
+2025-04-07,Kuala Lumpur,Laser,8,3600
+2025-04-07,Kuala Lumpur,Consultation,6,600
+2025-04-07,Penang,Facial,4,720
+2025-04-07,Penang,Laser,6,2700
+2025-04-07,Penang,Consultation,9,900
+2025-04-08,Selangor,Facial,4,720
+2025-04-08,Selangor,Laser,9,4050
+2025-04-08,Selangor,Consultation,4,400
+2025-04-08,Kuala Lumpur,Facial,6,1080
+2025-04-08,Kuala Lumpur,Laser,6,2700
+2025-04-08,Kuala Lumpur,Consultation,6,600
+2025-04-08,Penang,Facial,12,2160
+2025-04-08,Penang,Laser,4,1800
+2025-04-08,Penang,Consultation,4,400
+2025-04-09,Selangor,Facial,7,1260
+2025-04-09,Selangor,Laser,2,900
+2025-04-09,Selangor,Consultation,1,100
+2025-04-09,Kuala Lumpur,Facial,5,900
+2025-04-09,Kuala Lumpur,Laser,5,2250
+2025-04-09,Kuala Lumpur,Consultation,6,600
+2025-04-09,Penang,Facial,6,1080
+2025-04-09,Penang,Laser,6,2700
+2025-04-09,Penang,Consultation,5,500
+2025-04-10,Selangor,Facial,7,1260
+2025-04-10,Selangor,Laser,3,1350
+2025-04-10,Selangor,Consultation,5,500
+2025-04-10,Kuala Lumpur,Facial,8,1440
+2025-04-10,Kuala Lumpur,Laser,6,2700
+2025-04-10,Kuala Lumpur,Consultation,4,400
+2025-04-10,Penang,Facial,3,540
+2025-04-10,Penang,Laser,5,2250
+2025-04-10,Penang,Consultation,3,300
+2025-04-11,Selangor,Facial,3,540
+2025-04-11,Selangor,Laser,2,900
+2025-04-11,Selangor,Consultation,9,900
+2025-04-11,Kuala Lumpur,Facial,6,1080
+2025-04-11,Kuala Lumpur,Laser,6,2700
+2025-04-11,Kuala Lumpur,Consultation,5,500
+2025-04-11,Penang,Facial,5,900
+2025-04-11,Penang,Laser,4,1800
+2025-04-11,Penang,Consultation,5,500
+2025-04-12,Selangor,Facial,7,1260
+2025-04-12,Selangor,Laser,5,2250
+2025-04-12,Selangor,Consultation,5,500
+2025-04-12,Kuala Lumpur,Facial,3,540
+2025-04-12,Kuala Lumpur,Laser,5,2250
+2025-04-12,Kuala Lumpur,Consultation,2,200
+2025-04-12,Penang,Facial,3,540
+2025-04-12,Penang,Laser,4,1800
+2025-04-12,Penang,Consultation,3,300
+2025-04-13,Selangor,Facial,8,1440
+2025-04-13,Selangor,Laser,7,3150
+2025-04-13,Selangor,Consultation,8,800
+2025-04-13,Kuala Lumpur,Facial,2,360
+2025-04-13,Kuala Lumpur,Laser,4,1800
+2025-04-13,Kuala Lumpur,Consultation,3,300
+2025-04-13,Penang,Facial,0,0
+2025-04-13,Penang,Laser,12,5400
+2025-04-13,Penang,Consultation,1,100
+2025-04-14,Selangor,Facial,2,360
+2025-04-14,Selangor,Laser,6,2700
+2025-04-14,Selangor,Consultation,9,900
+2025-04-14,Kuala Lumpur,Facial,3,540
+2025-04-14,Kuala Lumpur,Laser,6,2700
+2025-04-14,Kuala Lumpur,Consultation,5,500
+2025-04-14,Penang,Facial,8,1440
+2025-04-14,Penang,Laser,11,4950
+2025-04-14,Penang,Consultation,4,400
+2025-04-15,Selangor,Facial,2,360
+2025-04-15,Selangor,Laser,4,1800
+2025-04-15,Selangor,Consultation,4,400
+2025-04-15,Kuala Lumpur,Facial,4,720
+2025-04-15,Kuala Lumpur,Laser,3,1350
+2025-04-15,Kuala Lumpur,Consultation,5,500
+2025-04-15,Penang,Facial,5,900
+2025-04-15,Penang,Laser,6,2700
+2025-04-15,Penang,Consultation,5,500
+2025-04-16,Selangor,Facial,5,900
+2025-04-16,Selangor,Laser,2,900
+2025-04-16,Selangor,Consultation,0,0
+2025-04-16,Kuala Lumpur,Facial,2,360
+2025-04-16,Kuala Lumpur,Laser,1,450
+2025-04-16,Kuala Lumpur,Consultation,7,700
+2025-04-16,Penang,Facial,3,540
+2025-04-16,Penang,Laser,7,3150
+2025-04-16,Penang,Consultation,2,200
+2025-04-17,Selangor,Facial,3,540
+2025-04-17,Selangor,Laser,9,4050
+2025-04-17,Selangor,Consultation,3,300
+2025-04-17,Kuala Lumpur,Facial,4,720
+2025-04-17,Kuala Lumpur,Laser,4,1800
+2025-04-17,Kuala Lumpur,Consultation,12,1200
+2025-04-17,Penang,Facial,7,1260
+2025-04-17,Penang,Laser,7,3150
+2025-04-17,Penang,Consultation,5,500
+2025-04-18,Selangor,Facial,2,360
+2025-04-18,Selangor,Laser,1,450
+2025-04-18,Selangor,Consultation,4,400
+2025-04-18,Kuala Lumpur,Facial,2,360
+2025-04-18,Kuala Lumpur,Laser,6,2700
+2025-04-18,Kuala Lumpur,Consultation,2,200
+2025-04-18,Penang,Facial,8,1440
+2025-04-18,Penang,Laser,6,2700
+2025-04-18,Penang,Consultation,5,500
+2025-04-19,Selangor,Facial,6,1080
+2025-04-19,Selangor,Laser,3,1350
+2025-04-19,Selangor,Consultation,3,300
+2025-04-19,Kuala Lumpur,Facial,5,900
+2025-04-19,Kuala Lumpur,Laser,8,3600
+2025-04-19,Kuala Lumpur,Consultation,5,500
+2025-04-19,Penang,Facial,5,900
+2025-04-19,Penang,Laser,6,2700
+2025-04-19,Penang,Consultation,3,300
+2025-04-20,Selangor,Facial,6,1080
+2025-04-20,Selangor,Laser,6,2700
+2025-04-20,Selangor,Consultation,3,300
+2025-04-20,Kuala Lumpur,Facial,4,720
+2025-04-20,Kuala Lumpur,Laser,8,3600
+2025-04-20,Kuala Lumpur,Consultation,5,500
+2025-04-20,Penang,Facial,6,1080
+2025-04-20,Penang,Laser,5,2250
+2025-04-20,Penang,Consultation,4,400
+2025-04-21,Selangor,Facial,3,540
+2025-04-21,Selangor,Laser,6,2700
+2025-04-21,Selangor,Consultation,2,200
+2025-04-21,Kuala Lumpur,Facial,2,360
+2025-04-21,Kuala Lumpur,Laser,5,2250
+2025-04-21,Kuala Lumpur,Consultation,4,400
+2025-04-21,Penang,Facial,1,180
+2025-04-21,Penang,Laser,4,1800
+2025-04-21,Penang,Consultation,1,100
+2025-04-22,Selangor,Facial,3,540
+2025-04-22,Selangor,Laser,5,2250
+2025-04-22,Selangor,Consultation,7,700
+2025-04-22,Kuala Lumpur,Facial,5,900
+2025-04-22,Kuala Lumpur,Laser,7,3150
+2025-04-22,Kuala Lumpur,Consultation,6,600
+2025-04-22,Penang,Facial,3,540
+2025-04-22,Penang,Laser,7,3150
+2025-04-22,Penang,Consultation,6,600
+2025-04-23,Selangor,Facial,2,360
+2025-04-23,Selangor,Laser,2,900
+2025-04-23,Selangor,Consultation,7,700
+2025-04-23,Kuala Lumpur,Facial,4,720
+2025-04-23,Kuala Lumpur,Laser,8,3600
+2025-04-23,Kuala Lumpur,Consultation,5,500
+2025-04-23,Penang,Facial,11,1980
+2025-04-23,Penang,Laser,2,900
+2025-04-23,Penang,Consultation,12,1200
+2025-04-24,Selangor,Facial,5,900
+2025-04-24,Selangor,Laser,5,2250
+2025-04-24,Selangor,Consultation,5,500
+2025-04-24,Kuala Lumpur,Facial,6,1080
+2025-04-24,Kuala Lumpur,Laser,2,900
+2025-04-24,Kuala Lumpur,Consultation,4,400
+2025-04-24,Penang,Facial,3,540
+2025-04-24,Penang,Laser,4,1800
+2025-04-24,Penang,Consultation,5,500
+2025-04-25,Selangor,Facial,6,1080
+2025-04-25,Selangor,Laser,3,1350
+2025-04-25,Selangor,Consultation,1,100
+2025-04-25,Kuala Lumpur,Facial,6,1080
+2025-04-25,Kuala Lumpur,Laser,3,1350
+2025-04-25,Kuala Lumpur,Consultation,5,500
+2025-04-25,Penang,Facial,3,540
+2025-04-25,Penang,Laser,9,4050
+2025-04-25,Penang,Consultation,4,400
+2025-04-26,Selangor,Facial,6,1080
+2025-04-26,Selangor,Laser,7,3150
+2025-04-26,Selangor,Consultation,2,200
+2025-04-26,Kuala Lumpur,Facial,6,1080
+2025-04-26,Kuala Lumpur,Laser,4,1800
+2025-04-26,Kuala Lumpur,Consultation,5,500
+2025-04-26,Penang,Facial,4,720
+2025-04-26,Penang,Laser,5,2250
+2025-04-26,Penang,Consultation,11,1100
+2025-04-27,Selangor,Facial,8,1440
+2025-04-27,Selangor,Laser,3,1350
+2025-04-27,Selangor,Consultation,5,500
+2025-04-27,Kuala Lumpur,Facial,3,540
+2025-04-27,Kuala Lumpur,Laser,5,2250
+2025-04-27,Kuala Lumpur,Consultation,4,400
+2025-04-27,Penang,Facial,4,720
+2025-04-27,Penang,Laser,5,2250
+2025-04-27,Penang,Consultation,6,600
+2025-04-28,Selangor,Facial,5,900
+2025-04-28,Selangor,Laser,1,450
+2025-04-28,Selangor,Consultation,9,900
+2025-04-28,Kuala Lumpur,Facial,7,1260
+2025-04-28,Kuala Lumpur,Laser,6,2700
+2025-04-28,Kuala Lumpur,Consultation,4,400
+2025-04-28,Penang,Facial,5,900
+2025-04-28,Penang,Laser,7,3150
+2025-04-28,Penang,Consultation,5,500
+2025-04-29,Selangor,Facial,5,900
+2025-04-29,Selangor,Laser,4,1800
+2025-04-29,Selangor,Consultation,9,900
+2025-04-29,Kuala Lumpur,Facial,9,1620
+2025-04-29,Kuala Lumpur,Laser,7,3150
+2025-04-29,Kuala Lumpur,Consultation,6,600
+2025-04-29,Penang,Facial,11,1980
+2025-04-29,Penang,Laser,6,2700
+2025-04-29,Penang,Consultation,5,500
+2025-04-30,Selangor,Facial,4,720
+2025-04-30,Selangor,Laser,5,2250
+2025-04-30,Selangor,Consultation,6,600
+2025-04-30,Kuala Lumpur,Facial,3,540
+2025-04-30,Kuala Lumpur,Laser,6,2700
+2025-04-30,Kuala Lumpur,Consultation,3,300
+2025-04-30,Penang,Facial,5,900
+2025-04-30,Penang,Laser,6,2700
+2025-04-30,Penang,Consultation,4,400
+2025-05-01,Selangor,Facial,5,900
+2025-05-01,Selangor,Laser,6,2700
+2025-05-01,Selangor,Consultation,4,400
+2025-05-01,Kuala Lumpur,Facial,2,360
+2025-05-01,Kuala Lumpur,Laser,3,1350
+2025-05-01,Kuala Lumpur,Consultation,4,400
+2025-05-01,Penang,Facial,3,540
+2025-05-01,Penang,Laser,2,900
+2025-05-01,Penang,Consultation,4,400
+2025-05-02,Selangor,Facial,6,1080
+2025-05-02,Selangor,Laser,5,2250
+2025-05-02,Selangor,Consultation,1,100
+2025-05-02,Kuala Lumpur,Facial,9,1620
+2025-05-02,Kuala Lumpur,Laser,3,1350
+2025-05-02,Kuala Lumpur,Consultation,3,300
+2025-05-02,Penang,Facial,3,540
+2025-05-02,Penang,Laser,2,900
+2025-05-02,Penang,Consultation,8,800
+2025-05-03,Selangor,Facial,3,540
+2025-05-03,Selangor,Laser,4,1800
+2025-05-03,Selangor,Consultation,2,200
+2025-05-03,Kuala Lumpur,Facial,6,1080
+2025-05-03,Kuala Lumpur,Laser,4,1800
+2025-05-03,Kuala Lumpur,Consultation,5,500
+2025-05-03,Penang,Facial,9,1620
+2025-05-03,Penang,Laser,6,2700
+2025-05-03,Penang,Consultation,7,700
+2025-05-04,Selangor,Facial,8,1440
+2025-05-04,Selangor,Laser,4,1800
+2025-05-04,Selangor,Consultation,5,500
+2025-05-04,Kuala Lumpur,Facial,6,1080
+2025-05-04,Kuala Lumpur,Laser,3,1350
+2025-05-04,Kuala Lumpur,Consultation,3,300
+2025-05-04,Penang,Facial,7,1260
+2025-05-04,Penang,Laser,4,1800
+2025-05-04,Penang,Consultation,5,500
+2025-05-05,Selangor,Facial,4,720
+2025-05-05,Selangor,Laser,9,4050
+2025-05-05,Selangor,Consultation,4,400
+2025-05-05,Kuala Lumpur,Facial,3,540
+2025-05-05,Kuala Lumpur,Laser,3,1350
+2025-05-05,Kuala Lumpur,Consultation,4,400
+2025-05-05,Penang,Facial,5,900
+2025-05-05,Penang,Laser,6,2700
+2025-05-05,Penang,Consultation,8,800
+2025-05-06,Selangor,Facial,5,900
+2025-05-06,Selangor,Laser,8,3600
+2025-05-06,Selangor,Consultation,4,400
+2025-05-06,Kuala Lumpur,Facial,5,900
+2025-05-06,Kuala Lumpur,Laser,6,2700
+2025-05-06,Kuala Lumpur,Consultation,2,200
+2025-05-06,Penang,Facial,11,1980
+2025-05-06,Penang,Laser,4,1800
+2025-05-06,Penang,Consultation,4,400
+2025-05-07,Selangor,Facial,8,1440
+2025-05-07,Selangor,Laser,6,2700
+2025-05-07,Selangor,Consultation,5,500
+2025-05-07,Kuala Lumpur,Facial,6,1080
+2025-05-07,Kuala Lumpur,Laser,4,1800
+2025-05-07,Kuala Lumpur,Consultation,5,500
+2025-05-07,Penang,Facial,1,180
+2025-05-07,Penang,Laser,5,2250
+2025-05-07,Penang,Consultation,3,300
+2025-05-08,Selangor,Facial,5,900
+2025-05-08,Selangor,Laser,3,1350
+2025-05-08,Selangor,Consultation,4,400
+2025-05-08,Kuala Lumpur,Facial,3,540
+2025-05-08,Kuala Lumpur,Laser,7,3150
+2025-05-08,Kuala Lumpur,Consultation,7,700
+2025-05-08,Penang,Facial,5,900
+2025-05-08,Penang,Laser,9,4050
+2025-05-08,Penang,Consultation,8,800
+2025-05-09,Selangor,Facial,2,360
+2025-05-09,Selangor,Laser,4,1800
+2025-05-09,Selangor,Consultation,5,500
+2025-05-09,Kuala Lumpur,Facial,5,900
+2025-05-09,Kuala Lumpur,Laser,5,2250
+2025-05-09,Kuala Lumpur,Consultation,7,700
+2025-05-09,Penang,Facial,15,2700
+2025-05-09,Penang,Laser,8,3600
+2025-05-09,Penang,Consultation,3,300
+2025-05-10,Selangor,Facial,8,1440
+2025-05-10,Selangor,Laser,6,2700
+2025-05-10,Selangor,Consultation,8,800
+2025-05-10,Kuala Lumpur,Facial,4,720
+2025-05-10,Kuala Lumpur,Laser,3,1350
+2025-05-10,Kuala Lumpur,Consultation,5,500
+2025-05-10,Penang,Facial,9,1620
+2025-05-10,Penang,Laser,5,2250
+2025-05-10,Penang,Consultation,4,400
+2025-05-11,Selangor,Facial,3,540
+2025-05-11,Selangor,Laser,7,3150
+2025-05-11,Selangor,Consultation,4,400
+2025-05-11,Kuala Lumpur,Facial,6,1080
+2025-05-11,Kuala Lumpur,Laser,2,900
+2025-05-11,Kuala Lumpur,Consultation,5,500
+2025-05-11,Penang,Facial,5,900
+2025-05-11,Penang,Laser,3,1350
+2025-05-11,Penang,Consultation,5,500
+2025-05-12,Selangor,Facial,4,720
+2025-05-12,Selangor,Laser,2,900
+2025-05-12,Selangor,Consultation,3,300
+2025-05-12,Kuala Lumpur,Facial,7,1260
+2025-05-12,Kuala Lumpur,Laser,6,2700
+2025-05-12,Kuala Lumpur,Consultation,6,600
+2025-05-12,Penang,Facial,6,1080
+2025-05-12,Penang,Laser,3,1350
+2025-05-12,Penang,Consultation,7,700
+2025-05-13,Selangor,Facial,4,720
+2025-05-13,Selangor,Laser,6,2700
+2025-05-13,Selangor,Consultation,4,400
+2025-05-13,Kuala Lumpur,Facial,6,1080
+2025-05-13,Kuala Lumpur,Laser,6,2700
+2025-05-13,Kuala Lumpur,Consultation,5,500
+2025-05-13,Penang,Facial,0,0
+2025-05-13,Penang,Laser,7,3150
+2025-05-13,Penang,Consultation,6,600
+2025-05-14,Selangor,Facial,6,1080
+2025-05-14,Selangor,Laser,3,1350
+2025-05-14,Selangor,Consultation,5,500
+2025-05-14,Kuala Lumpur,Facial,3,540
+2025-05-14,Kuala Lumpur,Laser,7,3150
+2025-05-14,Kuala Lumpur,Consultation,5,500
+2025-05-14,Penang,Facial,2,360
+2025-05-14,Penang,Laser,5,2250
+2025-05-14,Penang,Consultation,2,200
+2025-05-15,Selangor,Facial,10,1800
+2025-05-15,Selangor,Laser,7,3150
+2025-05-15,Selangor,Consultation,8,800
+2025-05-15,Kuala Lumpur,Facial,6,1080
+2025-05-15,Kuala Lumpur,Laser,7,3150
+2025-05-15,Kuala Lumpur,Consultation,6,600
+2025-05-15,Penang,Facial,3,540
+2025-05-15,Penang,Laser,2,900
+2025-05-15,Penang,Consultation,4,400
+2025-05-16,Selangor,Facial,3,540
+2025-05-16,Selangor,Laser,2,900
+2025-05-16,Selangor,Consultation,3,300
+2025-05-16,Kuala Lumpur,Facial,5,900
+2025-05-16,Kuala Lumpur,Laser,3,1350
+2025-05-16,Kuala Lumpur,Consultation,5,500
+2025-05-16,Penang,Facial,3,540
+2025-05-16,Penang,Laser,2,900
+2025-05-16,Penang,Consultation,6,600
+2025-05-17,Selangor,Facial,5,900
+2025-05-17,Selangor,Laser,4,1800
+2025-05-17,Selangor,Consultation,7,700
+2025-05-17,Kuala Lumpur,Facial,5,900
+2025-05-17,Kuala Lumpur,Laser,5,2250
+2025-05-17,Kuala Lumpur,Consultation,5,500
+2025-05-17,Penang,Facial,4,720
+2025-05-17,Penang,Laser,1,450
+2025-05-17,Penang,Consultation,8,800
+2025-05-18,Selangor,Facial,8,1440
+2025-05-18,Selangor,Laser,5,2250
+2025-05-18,Selangor,Consultation,4,400
+2025-05-18,Kuala Lumpur,Facial,2,360
+2025-05-18,Kuala Lumpur,Laser,4,1800
+2025-05-18,Kuala Lumpur,Consultation,6,600
+2025-05-18,Penang,Facial,5,900
+2025-05-18,Penang,Laser,4,1800
+2025-05-18,Penang,Consultation,6,600
+2025-05-19,Selangor,Facial,6,1080
+2025-05-19,Selangor,Laser,7,3150
+2025-05-19,Selangor,Consultation,9,900
+2025-05-19,Kuala Lumpur,Facial,9,1620
+2025-05-19,Kuala Lumpur,Laser,5,2250
+2025-05-19,Kuala Lumpur,Consultation,5,500
+2025-05-19,Penang,Facial,3,540
+2025-05-19,Penang,Laser,3,1350
+2025-05-19,Penang,Consultation,3,300
+2025-05-20,Selangor,Facial,5,900
+2025-05-20,Selangor,Laser,6,2700
+2025-05-20,Selangor,Consultation,3,300
+2025-05-20,Kuala Lumpur,Facial,6,1080
+2025-05-20,Kuala Lumpur,Laser,7,3150
+2025-05-20,Kuala Lumpur,Consultation,6,600
+2025-05-20,Penang,Facial,3,540
+2025-05-20,Penang,Laser,2,900
+2025-05-20,Penang,Consultation,5,500
+2025-05-21,Selangor,Facial,5,900
+2025-05-21,Selangor,Laser,3,1350
+2025-05-21,Selangor,Consultation,5,500
+2025-05-21,Kuala Lumpur,Facial,6,1080
+2025-05-21,Kuala Lumpur,Laser,5,2250
+2025-05-21,Kuala Lumpur,Consultation,2,200
+2025-05-21,Penang,Facial,7,1260
+2025-05-21,Penang,Laser,8,3600
+2025-05-21,Penang,Consultation,7,700
+2025-05-22,Selangor,Facial,6,1080
+2025-05-22,Selangor,Laser,2,900
+2025-05-22,Selangor,Consultation,4,400
+2025-05-22,Kuala Lumpur,Facial,4,720
+2025-05-22,Kuala Lumpur,Laser,3,1350
+2025-05-22,Kuala Lumpur,Consultation,4,400
+2025-05-22,Penang,Facial,4,720
+2025-05-22,Penang,Laser,3,1350
+2025-05-22,Penang,Consultation,3,300
+2025-05-23,Selangor,Facial,1,180
+2025-05-23,Selangor,Laser,5,2250
+2025-05-23,Selangor,Consultation,10,1000
+2025-05-23,Kuala Lumpur,Facial,7,1260
+2025-05-23,Kuala Lumpur,Laser,7,3150
+2025-05-23,Kuala Lumpur,Consultation,6,600
+2025-05-23,Penang,Facial,2,360
+2025-05-23,Penang,Laser,9,4050
+2025-05-23,Penang,Consultation,10,1000
+2025-05-24,Selangor,Facial,10,1800
+2025-05-24,Selangor,Laser,4,1800
+2025-05-24,Selangor,Consultation,3,300
+2025-05-24,Kuala Lumpur,Facial,3,540
+2025-05-24,Kuala Lumpur,Laser,0,0
+2025-05-24,Kuala Lumpur,Consultation,6,600
+2025-05-24,Penang,Facial,6,1080
+2025-05-24,Penang,Laser,3,1350
+2025-05-24,Penang,Consultation,9,900
+2025-05-25,Selangor,Facial,6,1080
+2025-05-25,Selangor,Laser,4,1800
+2025-05-25,Selangor,Consultation,8,800
+2025-05-25,Kuala Lumpur,Facial,7,1260
+2025-05-25,Kuala Lumpur,Laser,5,2250
+2025-05-25,Kuala Lumpur,Consultation,5,500
+2025-05-25,Penang,Facial,8,1440
+2025-05-25,Penang,Laser,7,3150
+2025-05-25,Penang,Consultation,11,1100
+2025-05-26,Selangor,Facial,1,180
+2025-05-26,Selangor,Laser,4,1800
+2025-05-26,Selangor,Consultation,2,200
+2025-05-26,Kuala Lumpur,Facial,3,540
+2025-05-26,Kuala Lumpur,Laser,1,450
+2025-05-26,Kuala Lumpur,Consultation,5,500
+2025-05-26,Penang,Facial,5,900
+2025-05-26,Penang,Laser,7,3150
+2025-05-26,Penang,Consultation,6,600
+2025-05-27,Selangor,Facial,4,720
+2025-05-27,Selangor,Laser,7,3150
+2025-05-27,Selangor,Consultation,3,300
+2025-05-27,Kuala Lumpur,Facial,3,540
+2025-05-27,Kuala Lumpur,Laser,4,1800
+2025-05-27,Kuala Lumpur,Consultation,4,400
+2025-05-27,Penang,Facial,10,1800
+2025-05-27,Penang,Laser,10,4500
+2025-05-27,Penang,Consultation,3,300
+2025-05-28,Selangor,Facial,3,540
+2025-05-28,Selangor,Laser,4,1800
+2025-05-28,Selangor,Consultation,4,400
+2025-05-28,Kuala Lumpur,Facial,7,1260
+2025-05-28,Kuala Lumpur,Laser,3,1350
+2025-05-28,Kuala Lumpur,Consultation,2,200
+2025-05-28,Penang,Facial,9,1620
+2025-05-28,Penang,Laser,2,900
+2025-05-28,Penang,Consultation,6,600
+2025-05-29,Selangor,Facial,7,1260
+2025-05-29,Selangor,Laser,6,2700
+2025-05-29,Selangor,Consultation,5,500
+2025-05-29,Kuala Lumpur,Facial,8,1440
+2025-05-29,Kuala Lumpur,Laser,3,1350
+2025-05-29,Kuala Lumpur,Consultation,8,800
+2025-05-29,Penang,Facial,7,1260
+2025-05-29,Penang,Laser,4,1800
+2025-05-29,Penang,Consultation,2,200
+2025-05-30,Selangor,Facial,4,720
+2025-05-30,Selangor,Laser,5,2250
+2025-05-30,Selangor,Consultation,7,700
+2025-05-30,Kuala Lumpur,Facial,8,1440
+2025-05-30,Kuala Lumpur,Laser,11,4950
+2025-05-30,Kuala Lumpur,Consultation,3,300
+2025-05-30,Penang,Facial,7,1260
+2025-05-30,Penang,Laser,4,1800
+2025-05-30,Penang,Consultation,5,500
+2025-05-31,Selangor,Facial,2,360
+2025-05-31,Selangor,Laser,6,2700
+2025-05-31,Selangor,Consultation,5,500
+2025-05-31,Kuala Lumpur,Facial,1,180
+2025-05-31,Kuala Lumpur,Laser,3,1350
+2025-05-31,Kuala Lumpur,Consultation,1,100
+2025-05-31,Penang,Facial,6,1080
+2025-05-31,Penang,Laser,7,3150
+2025-05-31,Penang,Consultation,4,400
+2025-06-01,Selangor,Facial,7,1260
+2025-06-01,Selangor,Laser,7,3150
+2025-06-01,Selangor,Consultation,4,400
+2025-06-01,Kuala Lumpur,Facial,1,180
+2025-06-01,Kuala Lumpur,Laser,3,1350
+2025-06-01,Kuala Lumpur,Consultation,6,600
+2025-06-01,Penang,Facial,1,180
+2025-06-01,Penang,Laser,8,3600
+2025-06-01,Penang,Consultation,5,500
+2025-06-02,Selangor,Facial,2,360
+2025-06-02,Selangor,Laser,3,1350
+2025-06-02,Selangor,Consultation,7,700
+2025-06-02,Kuala Lumpur,Facial,2,360
+2025-06-02,Kuala Lumpur,Laser,5,2250
+2025-06-02,Kuala Lumpur,Consultation,7,700
+2025-06-02,Penang,Facial,4,720
+2025-06-02,Penang,Laser,7,3150
+2025-06-02,Penang,Consultation,3,300
+2025-06-03,Selangor,Facial,6,1080
+2025-06-03,Selangor,Laser,7,3150
+2025-06-03,Selangor,Consultation,7,700
+2025-06-03,Kuala Lumpur,Facial,4,720
+2025-06-03,Kuala Lumpur,Laser,6,2700
+2025-06-03,Kuala Lumpur,Consultation,7,700
+2025-06-03,Penang,Facial,3,540
+2025-06-03,Penang,Laser,8,3600
+2025-06-03,Penang,Consultation,6,600
+2025-06-04,Selangor,Facial,2,360
+2025-06-04,Selangor,Laser,8,3600
+2025-06-04,Selangor,Consultation,7,700
+2025-06-04,Kuala Lumpur,Facial,5,900
+2025-06-04,Kuala Lumpur,Laser,9,4050
+2025-06-04,Kuala Lumpur,Consultation,3,300
+2025-06-04,Penang,Facial,6,1080
+2025-06-04,Penang,Laser,4,1800
+2025-06-04,Penang,Consultation,2,200
+2025-06-05,Selangor,Facial,2,360
+2025-06-05,Selangor,Laser,3,1350
+2025-06-05,Selangor,Consultation,6,600
+2025-06-05,Kuala Lumpur,Facial,4,720
+2025-06-05,Kuala Lumpur,Laser,6,2700
+2025-06-05,Kuala Lumpur,Consultation,5,500
+2025-06-05,Penang,Facial,4,720
+2025-06-05,Penang,Laser,4,1800
+2025-06-05,Penang,Consultation,5,500
+2025-06-06,Selangor,Facial,5,900
+2025-06-06,Selangor,Laser,3,1350
+2025-06-06,Selangor,Consultation,3,300
+2025-06-06,Kuala Lumpur,Facial,4,720
+2025-06-06,Kuala Lumpur,Laser,5,2250
+2025-06-06,Kuala Lumpur,Consultation,9,900
+2025-06-06,Penang,Facial,4,720
+2025-06-06,Penang,Laser,3,1350
+2025-06-06,Penang,Consultation,4,400
+2025-06-07,Selangor,Facial,7,1260
+2025-06-07,Selangor,Laser,6,2700
+2025-06-07,Selangor,Consultation,5,500
+2025-06-07,Kuala Lumpur,Facial,6,1080
+2025-06-07,Kuala Lumpur,Laser,6,2700
+2025-06-07,Kuala Lumpur,Consultation,6,600
+2025-06-07,Penang,Facial,5,900
+2025-06-07,Penang,Laser,5,2250
+2025-06-07,Penang,Consultation,4,400
+2025-06-08,Selangor,Facial,5,900
+2025-06-08,Selangor,Laser,4,1800
+2025-06-08,Selangor,Consultation,7,700
+2025-06-08,Kuala Lumpur,Facial,3,540
+2025-06-08,Kuala Lumpur,Laser,2,900
+2025-06-08,Kuala Lumpur,Consultation,5,500
+2025-06-08,Penang,Facial,6,1080
+2025-06-08,Penang,Laser,3,1350
+2025-06-08,Penang,Consultation,4,400
+2025-06-09,Selangor,Facial,6,1080
+2025-06-09,Selangor,Laser,3,1350
+2025-06-09,Selangor,Consultation,3,300
+2025-06-09,Kuala Lumpur,Facial,6,1080
+2025-06-09,Kuala Lumpur,Laser,4,1800
+2025-06-09,Kuala Lumpur,Consultation,3,300
+2025-06-09,Penang,Facial,6,1080
+2025-06-09,Penang,Laser,3,1350
+2025-06-09,Penang,Consultation,1,100
+2025-06-10,Selangor,Facial,1,180
+2025-06-10,Selangor,Laser,5,2250
+2025-06-10,Selangor,Consultation,10,1000
+2025-06-10,Kuala Lumpur,Facial,5,900
+2025-06-10,Kuala Lumpur,Laser,3,1350
+2025-06-10,Kuala Lumpur,Consultation,4,400
+2025-06-10,Penang,Facial,5,900
+2025-06-10,Penang,Laser,6,2700
+2025-06-10,Penang,Consultation,2,200
+2025-06-11,Selangor,Facial,5,900
+2025-06-11,Selangor,Laser,2,900
+2025-06-11,Selangor,Consultation,4,400
+2025-06-11,Kuala Lumpur,Facial,3,540
+2025-06-11,Kuala Lumpur,Laser,8,3600
+2025-06-11,Kuala Lumpur,Consultation,2,200
+2025-06-11,Penang,Facial,4,720
+2025-06-11,Penang,Laser,2,900
+2025-06-11,Penang,Consultation,4,400
+2025-06-12,Selangor,Facial,0,0
+2025-06-12,Selangor,Laser,7,3150
+2025-06-12,Selangor,Consultation,7,700
+2025-06-12,Kuala Lumpur,Facial,6,1080
+2025-06-12,Kuala Lumpur,Laser,1,450
+2025-06-12,Kuala Lumpur,Consultation,2,200
+2025-06-12,Penang,Facial,2,360
+2025-06-12,Penang,Laser,7,3150
+2025-06-12,Penang,Consultation,4,400
+2025-06-13,Selangor,Facial,3,540
+2025-06-13,Selangor,Laser,5,2250
+2025-06-13,Selangor,Consultation,7,700
+2025-06-13,Kuala Lumpur,Facial,4,720
+2025-06-13,Kuala Lumpur,Laser,2,900
+2025-06-13,Kuala Lumpur,Consultation,1,100
+2025-06-13,Penang,Facial,8,1440
+2025-06-13,Penang,Laser,1,450
+2025-06-13,Penang,Consultation,3,300
+2025-06-14,Selangor,Facial,3,540
+2025-06-14,Selangor,Laser,3,1350
+2025-06-14,Selangor,Consultation,6,600
+2025-06-14,Kuala Lumpur,Facial,7,1260
+2025-06-14,Kuala Lumpur,Laser,3,1350
+2025-06-14,Kuala Lumpur,Consultation,1,100
+2025-06-14,Penang,Facial,3,540
+2025-06-14,Penang,Laser,2,900
+2025-06-14,Penang,Consultation,5,500
+2025-06-15,Selangor,Facial,3,540
+2025-06-15,Selangor,Laser,6,2700
+2025-06-15,Selangor,Consultation,5,500
+2025-06-15,Kuala Lumpur,Facial,7,1260
+2025-06-15,Kuala Lumpur,Laser,1,450
+2025-06-15,Kuala Lumpur,Consultation,4,400
+2025-06-15,Penang,Facial,4,720
+2025-06-15,Penang,Laser,2,900
+2025-06-15,Penang,Consultation,3,300
+2025-06-16,Selangor,Facial,5,900
+2025-06-16,Selangor,Laser,7,3150
+2025-06-16,Selangor,Consultation,1,100
+2025-06-16,Kuala Lumpur,Facial,5,900
+2025-06-16,Kuala Lumpur,Laser,2,900
+2025-06-16,Kuala Lumpur,Consultation,4,400
+2025-06-16,Penang,Facial,9,1620
+2025-06-16,Penang,Laser,3,1350
+2025-06-16,Penang,Consultation,6,600
+2025-06-17,Selangor,Facial,2,360
+2025-06-17,Selangor,Laser,11,4950
+2025-06-17,Selangor,Consultation,4,400
+2025-06-17,Kuala Lumpur,Facial,5,900
+2025-06-17,Kuala Lumpur,Laser,3,1350
+2025-06-17,Kuala Lumpur,Consultation,8,800
+2025-06-17,Penang,Facial,6,1080
+2025-06-17,Penang,Laser,4,1800
+2025-06-17,Penang,Consultation,1,100
+2025-06-18,Selangor,Facial,3,540
+2025-06-18,Selangor,Laser,7,3150
+2025-06-18,Selangor,Consultation,8,800
+2025-06-18,Kuala Lumpur,Facial,5,900
+2025-06-18,Kuala Lumpur,Laser,8,3600
+2025-06-18,Kuala Lumpur,Consultation,4,400
+2025-06-18,Penang,Facial,5,900
+2025-06-18,Penang,Laser,5,2250
+2025-06-18,Penang,Consultation,3,300
+2025-06-19,Selangor,Facial,5,900
+2025-06-19,Selangor,Laser,4,1800
+2025-06-19,Selangor,Consultation,2,200
+2025-06-19,Kuala Lumpur,Facial,4,720
+2025-06-19,Kuala Lumpur,Laser,4,1800
+2025-06-19,Kuala Lumpur,Consultation,12,1200
+2025-06-19,Penang,Facial,2,360
+2025-06-19,Penang,Laser,7,3150
+2025-06-19,Penang,Consultation,6,600
+2025-06-20,Selangor,Facial,8,1440
+2025-06-20,Selangor,Laser,4,1800
+2025-06-20,Selangor,Consultation,5,500
+2025-06-20,Kuala Lumpur,Facial,8,1440
+2025-06-20,Kuala Lumpur,Laser,5,2250
+2025-06-20,Kuala Lumpur,Consultation,1,100
+2025-06-20,Penang,Facial,7,1260
+2025-06-20,Penang,Laser,5,2250
+2025-06-20,Penang,Consultation,4,400
+2025-06-21,Selangor,Facial,4,720
+2025-06-21,Selangor,Laser,5,2250
+2025-06-21,Selangor,Consultation,3,300
+2025-06-21,Kuala Lumpur,Facial,8,1440
+2025-06-21,Kuala Lumpur,Laser,2,900
+2025-06-21,Kuala Lumpur,Consultation,4,400
+2025-06-21,Penang,Facial,7,1260
+2025-06-21,Penang,Laser,2,900
+2025-06-21,Penang,Consultation,8,800
+2025-06-22,Selangor,Facial,5,900
+2025-06-22,Selangor,Laser,5,2250
+2025-06-22,Selangor,Consultation,10,1000
+2025-06-22,Kuala Lumpur,Facial,6,1080
+2025-06-22,Kuala Lumpur,Laser,5,2250
+2025-06-22,Kuala Lumpur,Consultation,8,800
+2025-06-22,Penang,Facial,5,900
+2025-06-22,Penang,Laser,4,1800
+2025-06-22,Penang,Consultation,5,500
+2025-06-23,Selangor,Facial,4,720
+2025-06-23,Selangor,Laser,5,2250
+2025-06-23,Selangor,Consultation,3,300
+2025-06-23,Kuala Lumpur,Facial,6,1080
+2025-06-23,Kuala Lumpur,Laser,7,3150
+2025-06-23,Kuala Lumpur,Consultation,4,400
+2025-06-23,Penang,Facial,2,360
+2025-06-23,Penang,Laser,2,900
+2025-06-23,Penang,Consultation,2,200
+2025-06-24,Selangor,Facial,7,1260
+2025-06-24,Selangor,Laser,4,1800
+2025-06-24,Selangor,Consultation,6,600
+2025-06-24,Kuala Lumpur,Facial,6,1080
+2025-06-24,Kuala Lumpur,Laser,5,2250
+2025-06-24,Kuala Lumpur,Consultation,8,800
+2025-06-24,Penang,Facial,5,900
+2025-06-24,Penang,Laser,4,1800
+2025-06-24,Penang,Consultation,7,700
+2025-06-25,Selangor,Facial,4,720
+2025-06-25,Selangor,Laser,5,2250
+2025-06-25,Selangor,Consultation,1,100
+2025-06-25,Kuala Lumpur,Facial,4,720
+2025-06-25,Kuala Lumpur,Laser,7,3150
+2025-06-25,Kuala Lumpur,Consultation,6,600
+2025-06-25,Penang,Facial,8,1440
+2025-06-25,Penang,Laser,4,1800
+2025-06-25,Penang,Consultation,2,200
+2025-06-26,Selangor,Facial,12,2160
+2025-06-26,Selangor,Laser,2,900
+2025-06-26,Selangor,Consultation,4,400
+2025-06-26,Kuala Lumpur,Facial,4,720
+2025-06-26,Kuala Lumpur,Laser,1,450
+2025-06-26,Kuala Lumpur,Consultation,3,300
+2025-06-26,Penang,Facial,4,720
+2025-06-26,Penang,Laser,8,3600
+2025-06-26,Penang,Consultation,2,200
+2025-06-27,Selangor,Facial,6,1080
+2025-06-27,Selangor,Laser,4,1800
+2025-06-27,Selangor,Consultation,4,400
+2025-06-27,Kuala Lumpur,Facial,4,720
+2025-06-27,Kuala Lumpur,Laser,2,900
+2025-06-27,Kuala Lumpur,Consultation,4,400
+2025-06-27,Penang,Facial,4,720
+2025-06-27,Penang,Laser,7,3150
+2025-06-27,Penang,Consultation,4,400
+2025-06-28,Selangor,Facial,2,360
+2025-06-28,Selangor,Laser,5,2250
+2025-06-28,Selangor,Consultation,5,500
+2025-06-28,Kuala Lumpur,Facial,4,720
+2025-06-28,Kuala Lumpur,Laser,6,2700
+2025-06-28,Kuala Lumpur,Consultation,7,700
+2025-06-28,Penang,Facial,4,720
+2025-06-28,Penang,Laser,1,450
+2025-06-28,Penang,Consultation,10,1000
+2025-06-29,Selangor,Facial,3,540
+2025-06-29,Selangor,Laser,7,3150
+2025-06-29,Selangor,Consultation,3,300
+2025-06-29,Kuala Lumpur,Facial,7,1260
+2025-06-29,Kuala Lumpur,Laser,2,900
+2025-06-29,Kuala Lumpur,Consultation,7,700
+2025-06-29,Penang,Facial,6,1080
+2025-06-29,Penang,Laser,5,2250
+2025-06-29,Penang,Consultation,2,200
+2025-06-30,Selangor,Facial,7,1260
+2025-06-30,Selangor,Laser,3,1350
+2025-06-30,Selangor,Consultation,10,1000
+2025-06-30,Kuala Lumpur,Facial,9,1620
+2025-06-30,Kuala Lumpur,Laser,6,2700
+2025-06-30,Kuala Lumpur,Consultation,6,600
+2025-06-30,Penang,Facial,3,540
+2025-06-30,Penang,Laser,6,2700
+2025-06-30,Penang,Consultation,6,600
+2025-07-01,Selangor,Facial,2,360
+2025-07-01,Selangor,Laser,3,1350
+2025-07-01,Selangor,Consultation,6,600
+2025-07-01,Kuala Lumpur,Facial,4,720
+2025-07-01,Kuala Lumpur,Laser,8,3600
+2025-07-01,Kuala Lumpur,Consultation,6,600
+2025-07-01,Penang,Facial,2,360
+2025-07-01,Penang,Laser,3,1350
+2025-07-01,Penang,Consultation,8,800
+2025-07-02,Selangor,Facial,1,180
+2025-07-02,Selangor,Laser,3,1350
+2025-07-02,Selangor,Consultation,6,600
+2025-07-02,Kuala Lumpur,Facial,7,1260
+2025-07-02,Kuala Lumpur,Laser,5,2250
+2025-07-02,Kuala Lumpur,Consultation,6,600
+2025-07-02,Penang,Facial,5,900
+2025-07-02,Penang,Laser,8,3600
+2025-07-02,Penang,Consultation,8,800
+2025-07-03,Selangor,Facial,2,360
+2025-07-03,Selangor,Laser,5,2250
+2025-07-03,Selangor,Consultation,6,600
+2025-07-03,Kuala Lumpur,Facial,5,900
+2025-07-03,Kuala Lumpur,Laser,8,3600
+2025-07-03,Kuala Lumpur,Consultation,4,400
+2025-07-03,Penang,Facial,8,1440
+2025-07-03,Penang,Laser,8,3600
+2025-07-03,Penang,Consultation,8,800
+2025-07-04,Selangor,Facial,5,900
+2025-07-04,Selangor,Laser,5,2250
+2025-07-04,Selangor,Consultation,10,1000
+2025-07-04,Kuala Lumpur,Facial,4,720
+2025-07-04,Kuala Lumpur,Laser,8,3600
+2025-07-04,Kuala Lumpur,Consultation,4,400
+2025-07-04,Penang,Facial,5,900
+2025-07-04,Penang,Laser,6,2700
+2025-07-04,Penang,Consultation,5,500
+2025-07-05,Selangor,Facial,4,720
+2025-07-05,Selangor,Laser,5,2250
+2025-07-05,Selangor,Consultation,3,300
+2025-07-05,Kuala Lumpur,Facial,6,1080
+2025-07-05,Kuala Lumpur,Laser,8,3600
+2025-07-05,Kuala Lumpur,Consultation,6,600
+2025-07-05,Penang,Facial,5,900
+2025-07-05,Penang,Laser,5,2250
+2025-07-05,Penang,Consultation,7,700
+2025-07-06,Selangor,Facial,4,720
+2025-07-06,Selangor,Laser,5,2250
+2025-07-06,Selangor,Consultation,6,600
+2025-07-06,Kuala Lumpur,Facial,2,360
+2025-07-06,Kuala Lumpur,Laser,2,900
+2025-07-06,Kuala Lumpur,Consultation,2,200
+2025-07-06,Penang,Facial,2,360
+2025-07-06,Penang,Laser,6,2700
+2025-07-06,Penang,Consultation,6,600
+2025-07-07,Selangor,Facial,5,900
+2025-07-07,Selangor,Laser,2,900
+2025-07-07,Selangor,Consultation,2,200
+2025-07-07,Kuala Lumpur,Facial,4,720
+2025-07-07,Kuala Lumpur,Laser,5,2250
+2025-07-07,Kuala Lumpur,Consultation,8,800
+2025-07-07,Penang,Facial,4,720
+2025-07-07,Penang,Laser,6,2700
+2025-07-07,Penang,Consultation,4,400
+2025-07-08,Selangor,Facial,5,900
+2025-07-08,Selangor,Laser,9,4050
+2025-07-08,Selangor,Consultation,3,300
+2025-07-08,Kuala Lumpur,Facial,2,360
+2025-07-08,Kuala Lumpur,Laser,5,2250
+2025-07-08,Kuala Lumpur,Consultation,3,300
+2025-07-08,Penang,Facial,4,720
+2025-07-08,Penang,Laser,5,2250
+2025-07-08,Penang,Consultation,5,500
+2025-07-09,Selangor,Facial,4,720
+2025-07-09,Selangor,Laser,4,1800
+2025-07-09,Selangor,Consultation,3,300
+2025-07-09,Kuala Lumpur,Facial,3,540
+2025-07-09,Kuala Lumpur,Laser,7,3150
+2025-07-09,Kuala Lumpur,Consultation,6,600
+2025-07-09,Penang,Facial,5,900
+2025-07-09,Penang,Laser,5,2250
+2025-07-09,Penang,Consultation,8,800
+2025-07-10,Selangor,Facial,4,720
+2025-07-10,Selangor,Laser,4,1800
+2025-07-10,Selangor,Consultation,3,300
+2025-07-10,Kuala Lumpur,Facial,4,720
+2025-07-10,Kuala Lumpur,Laser,2,900
+2025-07-10,Kuala Lumpur,Consultation,5,500
+2025-07-10,Penang,Facial,6,1080
+2025-07-10,Penang,Laser,2,900
+2025-07-10,Penang,Consultation,4,400
+2025-07-11,Selangor,Facial,11,1980
+2025-07-11,Selangor,Laser,5,2250
+2025-07-11,Selangor,Consultation,6,600
+2025-07-11,Kuala Lumpur,Facial,8,1440
+2025-07-11,Kuala Lumpur,Laser,3,1350
+2025-07-11,Kuala Lumpur,Consultation,0,0
+2025-07-11,Penang,Facial,8,1440
+2025-07-11,Penang,Laser,7,3150
+2025-07-11,Penang,Consultation,3,300
+2025-07-12,Selangor,Facial,7,1260
+2025-07-12,Selangor,Laser,5,2250
+2025-07-12,Selangor,Consultation,3,300
+2025-07-12,Kuala Lumpur,Facial,4,720
+2025-07-12,Kuala Lumpur,Laser,4,1800
+2025-07-12,Kuala Lumpur,Consultation,8,800
+2025-07-12,Penang,Facial,5,900
+2025-07-12,Penang,Laser,4,1800
+2025-07-12,Penang,Consultation,2,200
+2025-07-13,Selangor,Facial,8,1440
+2025-07-13,Selangor,Laser,5,2250
+2025-07-13,Selangor,Consultation,6,600
+2025-07-13,Kuala Lumpur,Facial,7,1260
+2025-07-13,Kuala Lumpur,Laser,2,900
+2025-07-13,Kuala Lumpur,Consultation,4,400
+2025-07-13,Penang,Facial,4,720
+2025-07-13,Penang,Laser,4,1800
+2025-07-13,Penang,Consultation,6,600
+2025-07-14,Selangor,Facial,5,900
+2025-07-14,Selangor,Laser,5,2250
+2025-07-14,Selangor,Consultation,4,400
+2025-07-14,Kuala Lumpur,Facial,9,1620
+2025-07-14,Kuala Lumpur,Laser,4,1800
+2025-07-14,Kuala Lumpur,Consultation,4,400
+2025-07-14,Penang,Facial,4,720
+2025-07-14,Penang,Laser,4,1800
+2025-07-14,Penang,Consultation,3,300
+2025-07-15,Selangor,Facial,2,360
+2025-07-15,Selangor,Laser,6,2700
+2025-07-15,Selangor,Consultation,4,400
+2025-07-15,Kuala Lumpur,Facial,3,540
+2025-07-15,Kuala Lumpur,Laser,3,1350
+2025-07-15,Kuala Lumpur,Consultation,5,500
+2025-07-15,Penang,Facial,6,1080
+2025-07-15,Penang,Laser,8,3600
+2025-07-15,Penang,Consultation,7,700
+2025-07-16,Selangor,Facial,3,540
+2025-07-16,Selangor,Laser,5,2250
+2025-07-16,Selangor,Consultation,4,400
+2025-07-16,Kuala Lumpur,Facial,3,540
+2025-07-16,Kuala Lumpur,Laser,3,1350
+2025-07-16,Kuala Lumpur,Consultation,8,800
+2025-07-16,Penang,Facial,4,720
+2025-07-16,Penang,Laser,3,1350
+2025-07-16,Penang,Consultation,3,300
+2025-07-17,Selangor,Facial,10,1800
+2025-07-17,Selangor,Laser,5,2250
+2025-07-17,Selangor,Consultation,2,200
+2025-07-17,Kuala Lumpur,Facial,5,900
+2025-07-17,Kuala Lumpur,Laser,5,2250
+2025-07-17,Kuala Lumpur,Consultation,4,400
+2025-07-17,Penang,Facial,6,1080
+2025-07-17,Penang,Laser,9,4050
+2025-07-17,Penang,Consultation,4,400
+2025-07-18,Selangor,Facial,3,540
+2025-07-18,Selangor,Laser,1,450
+2025-07-18,Selangor,Consultation,5,500
+2025-07-18,Kuala Lumpur,Facial,6,1080
+2025-07-18,Kuala Lumpur,Laser,3,1350
+2025-07-18,Kuala Lumpur,Consultation,4,400
+2025-07-18,Penang,Facial,4,720
+2025-07-18,Penang,Laser,6,2700
+2025-07-18,Penang,Consultation,3,300
+2025-07-19,Selangor,Facial,3,540
+2025-07-19,Selangor,Laser,8,3600
+2025-07-19,Selangor,Consultation,6,600
+2025-07-19,Kuala Lumpur,Facial,6,1080
+2025-07-19,Kuala Lumpur,Laser,3,1350
+2025-07-19,Kuala Lumpur,Consultation,4,400
+2025-07-19,Penang,Facial,1,180
+2025-07-19,Penang,Laser,9,4050
+2025-07-19,Penang,Consultation,1,100
+2025-07-20,Selangor,Facial,4,720
+2025-07-20,Selangor,Laser,8,3600
+2025-07-20,Selangor,Consultation,5,500
+2025-07-20,Kuala Lumpur,Facial,4,720
+2025-07-20,Kuala Lumpur,Laser,4,1800
+2025-07-20,Kuala Lumpur,Consultation,7,700
+2025-07-20,Penang,Facial,6,1080
+2025-07-20,Penang,Laser,4,1800
+2025-07-20,Penang,Consultation,7,700
+2025-07-21,Selangor,Facial,3,540
+2025-07-21,Selangor,Laser,6,2700
+2025-07-21,Selangor,Consultation,1,100
+2025-07-21,Kuala Lumpur,Facial,3,540
+2025-07-21,Kuala Lumpur,Laser,6,2700
+2025-07-21,Kuala Lumpur,Consultation,5,500
+2025-07-21,Penang,Facial,6,1080
+2025-07-21,Penang,Laser,6,2700
+2025-07-21,Penang,Consultation,4,400
+2025-07-22,Selangor,Facial,9,1620
+2025-07-22,Selangor,Laser,4,1800
+2025-07-22,Selangor,Consultation,10,1000
+2025-07-22,Kuala Lumpur,Facial,6,1080
+2025-07-22,Kuala Lumpur,Laser,7,3150
+2025-07-22,Kuala Lumpur,Consultation,3,300
+2025-07-22,Penang,Facial,4,720
+2025-07-22,Penang,Laser,6,2700
+2025-07-22,Penang,Consultation,9,900
+2025-07-23,Selangor,Facial,9,1620
+2025-07-23,Selangor,Laser,4,1800
+2025-07-23,Selangor,Consultation,7,700
+2025-07-23,Kuala Lumpur,Facial,5,900
+2025-07-23,Kuala Lumpur,Laser,8,3600
+2025-07-23,Kuala Lumpur,Consultation,1,100
+2025-07-23,Penang,Facial,3,540
+2025-07-23,Penang,Laser,6,2700
+2025-07-23,Penang,Consultation,5,500
+2025-07-24,Selangor,Facial,3,540
+2025-07-24,Selangor,Laser,3,1350
+2025-07-24,Selangor,Consultation,6,600
+2025-07-24,Kuala Lumpur,Facial,7,1260
+2025-07-24,Kuala Lumpur,Laser,7,3150
+2025-07-24,Kuala Lumpur,Consultation,4,400
+2025-07-24,Penang,Facial,3,540
+2025-07-24,Penang,Laser,4,1800
+2025-07-24,Penang,Consultation,6,600
+2025-07-25,Selangor,Facial,5,900
+2025-07-25,Selangor,Laser,6,2700
+2025-07-25,Selangor,Consultation,4,400
+2025-07-25,Kuala Lumpur,Facial,8,1440
+2025-07-25,Kuala Lumpur,Laser,8,3600
+2025-07-25,Kuala Lumpur,Consultation,4,400
+2025-07-25,Penang,Facial,2,360
+2025-07-25,Penang,Laser,6,2700
+2025-07-25,Penang,Consultation,5,500
+2025-07-26,Selangor,Facial,6,1080
+2025-07-26,Selangor,Laser,6,2700
+2025-07-26,Selangor,Consultation,2,200
+2025-07-26,Kuala Lumpur,Facial,2,360
+2025-07-26,Kuala Lumpur,Laser,3,1350
+2025-07-26,Kuala Lumpur,Consultation,3,300
+2025-07-26,Penang,Facial,2,360
+2025-07-26,Penang,Laser,3,1350
+2025-07-26,Penang,Consultation,7,700
+2025-07-27,Selangor,Facial,4,720
+2025-07-27,Selangor,Laser,4,1800
+2025-07-27,Selangor,Consultation,6,600
+2025-07-27,Kuala Lumpur,Facial,1,180
+2025-07-27,Kuala Lumpur,Laser,2,900
+2025-07-27,Kuala Lumpur,Consultation,4,400
+2025-07-27,Penang,Facial,5,900
+2025-07-27,Penang,Laser,6,2700
+2025-07-27,Penang,Consultation,6,600
+2025-07-28,Selangor,Facial,6,1080
+2025-07-28,Selangor,Laser,3,1350
+2025-07-28,Selangor,Consultation,5,500
+2025-07-28,Kuala Lumpur,Facial,5,900
+2025-07-28,Kuala Lumpur,Laser,8,3600
+2025-07-28,Kuala Lumpur,Consultation,2,200
+2025-07-28,Penang,Facial,10,1800
+2025-07-28,Penang,Laser,1,450
+2025-07-28,Penang,Consultation,4,400
+2025-07-29,Selangor,Facial,5,900
+2025-07-29,Selangor,Laser,5,2250
+2025-07-29,Selangor,Consultation,6,600
+2025-07-29,Kuala Lumpur,Facial,1,180
+2025-07-29,Kuala Lumpur,Laser,3,1350
+2025-07-29,Kuala Lumpur,Consultation,6,600
+2025-07-29,Penang,Facial,5,900
+2025-07-29,Penang,Laser,5,2250
+2025-07-29,Penang,Consultation,9,900
+2025-07-30,Selangor,Facial,2,360
+2025-07-30,Selangor,Laser,7,3150
+2025-07-30,Selangor,Consultation,2,200
+2025-07-30,Kuala Lumpur,Facial,3,540
+2025-07-30,Kuala Lumpur,Laser,4,1800
+2025-07-30,Kuala Lumpur,Consultation,2,200
+2025-07-30,Penang,Facial,4,720
+2025-07-30,Penang,Laser,3,1350
+2025-07-30,Penang,Consultation,5,500
+2025-07-31,Selangor,Facial,2,360
+2025-07-31,Selangor,Laser,6,2700
+2025-07-31,Selangor,Consultation,3,300
+2025-07-31,Kuala Lumpur,Facial,2,360
+2025-07-31,Kuala Lumpur,Laser,3,1350
+2025-07-31,Kuala Lumpur,Consultation,3,300
+2025-07-31,Penang,Facial,4,720
+2025-07-31,Penang,Laser,4,1800
+2025-07-31,Penang,Consultation,11,1100
+2025-08-01,Selangor,Facial,11,1980
+2025-08-01,Selangor,Laser,5,2250
+2025-08-01,Selangor,Consultation,6,600
+2025-08-01,Kuala Lumpur,Facial,4,720
+2025-08-01,Kuala Lumpur,Laser,5,2250
+2025-08-01,Kuala Lumpur,Consultation,4,400
+2025-08-01,Penang,Facial,2,360
+2025-08-01,Penang,Laser,7,3150
+2025-08-01,Penang,Consultation,4,400
+2025-08-02,Selangor,Facial,4,720
+2025-08-02,Selangor,Laser,4,1800
+2025-08-02,Selangor,Consultation,2,200
+2025-08-02,Kuala Lumpur,Facial,8,1440
+2025-08-02,Kuala Lumpur,Laser,10,4500
+2025-08-02,Kuala Lumpur,Consultation,6,600
+2025-08-02,Penang,Facial,4,720
+2025-08-02,Penang,Laser,11,4950
+2025-08-02,Penang,Consultation,3,300
+2025-08-03,Selangor,Facial,9,1620
+2025-08-03,Selangor,Laser,3,1350
+2025-08-03,Selangor,Consultation,6,600
+2025-08-03,Kuala Lumpur,Facial,3,540
+2025-08-03,Kuala Lumpur,Laser,9,4050
+2025-08-03,Kuala Lumpur,Consultation,4,400
+2025-08-03,Penang,Facial,7,1260
+2025-08-03,Penang,Laser,7,3150
+2025-08-03,Penang,Consultation,7,700
+2025-08-04,Selangor,Facial,5,900
+2025-08-04,Selangor,Laser,4,1800
+2025-08-04,Selangor,Consultation,6,600
+2025-08-04,Kuala Lumpur,Facial,5,900
+2025-08-04,Kuala Lumpur,Laser,7,3150
+2025-08-04,Kuala Lumpur,Consultation,5,500
+2025-08-04,Penang,Facial,7,1260
+2025-08-04,Penang,Laser,4,1800
+2025-08-04,Penang,Consultation,6,600
+2025-08-05,Selangor,Facial,8,1440
+2025-08-05,Selangor,Laser,8,3600
+2025-08-05,Selangor,Consultation,5,500
+2025-08-05,Kuala Lumpur,Facial,6,1080
+2025-08-05,Kuala Lumpur,Laser,6,2700
+2025-08-05,Kuala Lumpur,Consultation,7,700
+2025-08-05,Penang,Facial,1,180
+2025-08-05,Penang,Laser,4,1800
+2025-08-05,Penang,Consultation,1,100
+2025-08-06,Selangor,Facial,5,900
+2025-08-06,Selangor,Laser,3,1350
+2025-08-06,Selangor,Consultation,6,600
+2025-08-06,Kuala Lumpur,Facial,5,900
+2025-08-06,Kuala Lumpur,Laser,5,2250
+2025-08-06,Kuala Lumpur,Consultation,6,600
+2025-08-06,Penang,Facial,3,540
+2025-08-06,Penang,Laser,4,1800
+2025-08-06,Penang,Consultation,4,400
+2025-08-07,Selangor,Facial,3,540
+2025-08-07,Selangor,Laser,6,2700
+2025-08-07,Selangor,Consultation,3,300
+2025-08-07,Kuala Lumpur,Facial,3,540
+2025-08-07,Kuala Lumpur,Laser,5,2250
+2025-08-07,Kuala Lumpur,Consultation,6,600
+2025-08-07,Penang,Facial,3,540
+2025-08-07,Penang,Laser,3,1350
+2025-08-07,Penang,Consultation,2,200
+2025-08-08,Selangor,Facial,2,360
+2025-08-08,Selangor,Laser,3,1350
+2025-08-08,Selangor,Consultation,5,500
+2025-08-08,Kuala Lumpur,Facial,7,1260
+2025-08-08,Kuala Lumpur,Laser,5,2250
+2025-08-08,Kuala Lumpur,Consultation,3,300
+2025-08-08,Penang,Facial,7,1260
+2025-08-08,Penang,Laser,5,2250
+2025-08-08,Penang,Consultation,6,600
+2025-08-09,Selangor,Facial,5,900
+2025-08-09,Selangor,Laser,5,2250
+2025-08-09,Selangor,Consultation,5,500
+2025-08-09,Kuala Lumpur,Facial,2,360
+2025-08-09,Kuala Lumpur,Laser,5,2250
+2025-08-09,Kuala Lumpur,Consultation,6,600
+2025-08-09,Penang,Facial,3,540
+2025-08-09,Penang,Laser,10,4500
+2025-08-09,Penang,Consultation,6,600
+2025-08-10,Selangor,Facial,6,1080
+2025-08-10,Selangor,Laser,5,2250
+2025-08-10,Selangor,Consultation,6,600
+2025-08-10,Kuala Lumpur,Facial,5,900
+2025-08-10,Kuala Lumpur,Laser,4,1800
+2025-08-10,Kuala Lumpur,Consultation,7,700
+2025-08-10,Penang,Facial,5,900
+2025-08-10,Penang,Laser,11,4950
+2025-08-10,Penang,Consultation,3,300
+2025-08-11,Selangor,Facial,6,1080
+2025-08-11,Selangor,Laser,1,450
+2025-08-11,Selangor,Consultation,3,300
+2025-08-11,Kuala Lumpur,Facial,4,720
+2025-08-11,Kuala Lumpur,Laser,6,2700
+2025-08-11,Kuala Lumpur,Consultation,5,500
+2025-08-11,Penang,Facial,4,720
+2025-08-11,Penang,Laser,2,900
+2025-08-11,Penang,Consultation,3,300
+2025-08-12,Selangor,Facial,6,1080
+2025-08-12,Selangor,Laser,2,900
+2025-08-12,Selangor,Consultation,5,500
+2025-08-12,Kuala Lumpur,Facial,6,1080
+2025-08-12,Kuala Lumpur,Laser,8,3600
+2025-08-12,Kuala Lumpur,Consultation,4,400
+2025-08-12,Penang,Facial,4,720
+2025-08-12,Penang,Laser,9,4050
+2025-08-12,Penang,Consultation,5,500
+2025-08-13,Selangor,Facial,4,720
+2025-08-13,Selangor,Laser,8,3600
+2025-08-13,Selangor,Consultation,2,200
+2025-08-13,Kuala Lumpur,Facial,3,540
+2025-08-13,Kuala Lumpur,Laser,10,4500
+2025-08-13,Kuala Lumpur,Consultation,6,600
+2025-08-13,Penang,Facial,5,900
+2025-08-13,Penang,Laser,6,2700
+2025-08-13,Penang,Consultation,2,200
+2025-08-14,Selangor,Facial,5,900
+2025-08-14,Selangor,Laser,4,1800
+2025-08-14,Selangor,Consultation,8,800
+2025-08-14,Kuala Lumpur,Facial,4,720
+2025-08-14,Kuala Lumpur,Laser,7,3150
+2025-08-14,Kuala Lumpur,Consultation,10,1000
+2025-08-14,Penang,Facial,6,1080
+2025-08-14,Penang,Laser,6,2700
+2025-08-14,Penang,Consultation,3,300
+2025-08-15,Selangor,Facial,4,720
+2025-08-15,Selangor,Laser,3,1350
+2025-08-15,Selangor,Consultation,8,800
+2025-08-15,Kuala Lumpur,Facial,4,720
+2025-08-15,Kuala Lumpur,Laser,7,3150
+2025-08-15,Kuala Lumpur,Consultation,5,500
+2025-08-15,Penang,Facial,6,1080
+2025-08-15,Penang,Laser,8,3600
+2025-08-15,Penang,Consultation,5,500
+2025-08-16,Selangor,Facial,6,1080
+2025-08-16,Selangor,Laser,4,1800
+2025-08-16,Selangor,Consultation,11,1100
+2025-08-16,Kuala Lumpur,Facial,2,360
+2025-08-16,Kuala Lumpur,Laser,7,3150
+2025-08-16,Kuala Lumpur,Consultation,5,500
+2025-08-16,Penang,Facial,6,1080
+2025-08-16,Penang,Laser,5,2250
+2025-08-16,Penang,Consultation,4,400
+2025-08-17,Selangor,Facial,3,540
+2025-08-17,Selangor,Laser,4,1800
+2025-08-17,Selangor,Consultation,11,1100
+2025-08-17,Kuala Lumpur,Facial,2,360
+2025-08-17,Kuala Lumpur,Laser,7,3150
+2025-08-17,Kuala Lumpur,Consultation,6,600
+2025-08-17,Penang,Facial,6,1080
+2025-08-17,Penang,Laser,8,3600
+2025-08-17,Penang,Consultation,8,800
+2025-08-18,Selangor,Facial,4,720
+2025-08-18,Selangor,Laser,8,3600
+2025-08-18,Selangor,Consultation,5,500
+2025-08-18,Kuala Lumpur,Facial,4,720
+2025-08-18,Kuala Lumpur,Laser,3,1350
+2025-08-18,Kuala Lumpur,Consultation,7,700
+2025-08-18,Penang,Facial,4,720
+2025-08-18,Penang,Laser,6,2700
+2025-08-18,Penang,Consultation,10,1000
+2025-08-19,Selangor,Facial,7,1260
+2025-08-19,Selangor,Laser,8,3600
+2025-08-19,Selangor,Consultation,8,800
+2025-08-19,Kuala Lumpur,Facial,5,900
+2025-08-19,Kuala Lumpur,Laser,5,2250
+2025-08-19,Kuala Lumpur,Consultation,4,400
+2025-08-19,Penang,Facial,2,360
+2025-08-19,Penang,Laser,5,2250
+2025-08-19,Penang,Consultation,7,700
+2025-08-20,Selangor,Facial,8,1440
+2025-08-20,Selangor,Laser,9,4050
+2025-08-20,Selangor,Consultation,3,300
+2025-08-20,Kuala Lumpur,Facial,5,900
+2025-08-20,Kuala Lumpur,Laser,3,1350
+2025-08-20,Kuala Lumpur,Consultation,3,300
+2025-08-20,Penang,Facial,5,900
+2025-08-20,Penang,Laser,3,1350
+2025-08-20,Penang,Consultation,6,600
+2025-08-21,Selangor,Facial,5,900
+2025-08-21,Selangor,Laser,3,1350
+2025-08-21,Selangor,Consultation,4,400
+2025-08-21,Kuala Lumpur,Facial,5,900
+2025-08-21,Kuala Lumpur,Laser,3,1350
+2025-08-21,Kuala Lumpur,Consultation,8,800
+2025-08-21,Penang,Facial,9,1620
+2025-08-21,Penang,Laser,5,2250
+2025-08-21,Penang,Consultation,2,200
+2025-08-22,Selangor,Facial,5,900
+2025-08-22,Selangor,Laser,4,1800
+2025-08-22,Selangor,Consultation,8,800
+2025-08-22,Kuala Lumpur,Facial,7,1260
+2025-08-22,Kuala Lumpur,Laser,7,3150
+2025-08-22,Kuala Lumpur,Consultation,8,800
+2025-08-22,Penang,Facial,7,1260
+2025-08-22,Penang,Laser,5,2250
+2025-08-22,Penang,Consultation,8,800
+2025-08-23,Selangor,Facial,3,540
+2025-08-23,Selangor,Laser,7,3150
+2025-08-23,Selangor,Consultation,4,400
+2025-08-23,Kuala Lumpur,Facial,5,900
+2025-08-23,Kuala Lumpur,Laser,5,2250
+2025-08-23,Kuala Lumpur,Consultation,4,400
+2025-08-23,Penang,Facial,5,900
+2025-08-23,Penang,Laser,6,2700
+2025-08-23,Penang,Consultation,7,700
+2025-08-24,Selangor,Facial,7,1260
+2025-08-24,Selangor,Laser,8,3600
+2025-08-24,Selangor,Consultation,4,400
+2025-08-24,Kuala Lumpur,Facial,2,360
+2025-08-24,Kuala Lumpur,Laser,2,900
+2025-08-24,Kuala Lumpur,Consultation,7,700
+2025-08-24,Penang,Facial,3,540
+2025-08-24,Penang,Laser,6,2700
+2025-08-24,Penang,Consultation,4,400
+2025-08-25,Selangor,Facial,4,720
+2025-08-25,Selangor,Laser,3,1350
+2025-08-25,Selangor,Consultation,4,400
+2025-08-25,Kuala Lumpur,Facial,10,1800
+2025-08-25,Kuala Lumpur,Laser,11,4950
+2025-08-25,Kuala Lumpur,Consultation,4,400
+2025-08-25,Penang,Facial,8,1440
+2025-08-25,Penang,Laser,4,1800
+2025-08-25,Penang,Consultation,2,200
+2025-08-26,Selangor,Facial,3,540
+2025-08-26,Selangor,Laser,7,3150
+2025-08-26,Selangor,Consultation,6,600
+2025-08-26,Kuala Lumpur,Facial,6,1080
+2025-08-26,Kuala Lumpur,Laser,8,3600
+2025-08-26,Kuala Lumpur,Consultation,6,600
+2025-08-26,Penang,Facial,5,900
+2025-08-26,Penang,Laser,7,3150
+2025-08-26,Penang,Consultation,6,600
+2025-08-27,Selangor,Facial,5,900
+2025-08-27,Selangor,Laser,4,1800
+2025-08-27,Selangor,Consultation,8,800
+2025-08-27,Kuala Lumpur,Facial,3,540
+2025-08-27,Kuala Lumpur,Laser,7,3150
+2025-08-27,Kuala Lumpur,Consultation,6,600
+2025-08-27,Penang,Facial,9,1620
+2025-08-27,Penang,Laser,4,1800
+2025-08-27,Penang,Consultation,7,700
+2025-08-28,Selangor,Facial,6,1080
+2025-08-28,Selangor,Laser,2,900
+2025-08-28,Selangor,Consultation,4,400
+2025-08-28,Kuala Lumpur,Facial,5,900
+2025-08-28,Kuala Lumpur,Laser,1,450
+2025-08-28,Kuala Lumpur,Consultation,4,400
+2025-08-28,Penang,Facial,1,180
+2025-08-28,Penang,Laser,2,900
+2025-08-28,Penang,Consultation,5,500
+2025-08-29,Selangor,Facial,3,540
+2025-08-29,Selangor,Laser,7,3150
+2025-08-29,Selangor,Consultation,7,700
+2025-08-29,Kuala Lumpur,Facial,5,900
+2025-08-29,Kuala Lumpur,Laser,5,2250
+2025-08-29,Kuala Lumpur,Consultation,6,600
+2025-08-29,Penang,Facial,4,720
+2025-08-29,Penang,Laser,8,3600
+2025-08-29,Penang,Consultation,7,700
+2025-08-30,Selangor,Facial,2,360
+2025-08-30,Selangor,Laser,2,900
+2025-08-30,Selangor,Consultation,8,800
+2025-08-30,Kuala Lumpur,Facial,4,720
+2025-08-30,Kuala Lumpur,Laser,7,3150
+2025-08-30,Kuala Lumpur,Consultation,3,300
+2025-08-30,Penang,Facial,4,720
+2025-08-30,Penang,Laser,4,1800
+2025-08-30,Penang,Consultation,2,200
+2025-08-31,Selangor,Facial,2,360
+2025-08-31,Selangor,Laser,2,900
+2025-08-31,Selangor,Consultation,5,500
+2025-08-31,Kuala Lumpur,Facial,9,1620
+2025-08-31,Kuala Lumpur,Laser,4,1800
+2025-08-31,Kuala Lumpur,Consultation,6,600
+2025-08-31,Penang,Facial,3,540
+2025-08-31,Penang,Laser,5,2250
+2025-08-31,Penang,Consultation,4,400
+2025-09-01,Selangor,Facial,5,900
+2025-09-01,Selangor,Laser,7,3150
+2025-09-01,Selangor,Consultation,1,100
+2025-09-01,Kuala Lumpur,Facial,4,720
+2025-09-01,Kuala Lumpur,Laser,1,450
+2025-09-01,Kuala Lumpur,Consultation,7,700
+2025-09-01,Penang,Facial,1,180
+2025-09-01,Penang,Laser,4,1800
+2025-09-01,Penang,Consultation,4,400
+2025-09-02,Selangor,Facial,2,360
+2025-09-02,Selangor,Laser,2,900
+2025-09-02,Selangor,Consultation,4,400
+2025-09-02,Kuala Lumpur,Facial,2,360
+2025-09-02,Kuala Lumpur,Laser,6,2700
+2025-09-02,Kuala Lumpur,Consultation,1,100
+2025-09-02,Penang,Facial,0,0
+2025-09-02,Penang,Laser,6,2700
+2025-09-02,Penang,Consultation,4,400
+2025-09-03,Selangor,Facial,6,1080
+2025-09-03,Selangor,Laser,3,1350
+2025-09-03,Selangor,Consultation,4,400
+2025-09-03,Kuala Lumpur,Facial,6,1080
+2025-09-03,Kuala Lumpur,Laser,2,900
+2025-09-03,Kuala Lumpur,Consultation,3,300
+2025-09-03,Penang,Facial,8,1440
+2025-09-03,Penang,Laser,1,450
+2025-09-03,Penang,Consultation,5,500
+2025-09-04,Selangor,Facial,5,900
+2025-09-04,Selangor,Laser,3,1350
+2025-09-04,Selangor,Consultation,1,100
+2025-09-04,Kuala Lumpur,Facial,3,540
+2025-09-04,Kuala Lumpur,Laser,3,1350
+2025-09-04,Kuala Lumpur,Consultation,5,500
+2025-09-04,Penang,Facial,8,1440
+2025-09-04,Penang,Laser,4,1800
+2025-09-04,Penang,Consultation,5,500
+2025-09-05,Selangor,Facial,1,180
+2025-09-05,Selangor,Laser,4,1800
+2025-09-05,Selangor,Consultation,9,900
+2025-09-05,Kuala Lumpur,Facial,5,900
+2025-09-05,Kuala Lumpur,Laser,0,0
+2025-09-05,Kuala Lumpur,Consultation,6,600
+2025-09-05,Penang,Facial,8,1440
+2025-09-05,Penang,Laser,8,3600
+2025-09-05,Penang,Consultation,4,400
+2025-09-06,Selangor,Facial,2,360
+2025-09-06,Selangor,Laser,6,2700
+2025-09-06,Selangor,Consultation,5,500
+2025-09-06,Kuala Lumpur,Facial,9,1620
+2025-09-06,Kuala Lumpur,Laser,4,1800
+2025-09-06,Kuala Lumpur,Consultation,3,300
+2025-09-06,Penang,Facial,6,1080
+2025-09-06,Penang,Laser,5,2250
+2025-09-06,Penang,Consultation,4,400
+2025-09-07,Selangor,Facial,3,540
+2025-09-07,Selangor,Laser,7,3150
+2025-09-07,Selangor,Consultation,5,500
+2025-09-07,Kuala Lumpur,Facial,3,540
+2025-09-07,Kuala Lumpur,Laser,7,3150
+2025-09-07,Kuala Lumpur,Consultation,3,300
+2025-09-07,Penang,Facial,4,720
+2025-09-07,Penang,Laser,6,2700
+2025-09-07,Penang,Consultation,4,400
+2025-09-08,Selangor,Facial,6,1080
+2025-09-08,Selangor,Laser,4,1800
+2025-09-08,Selangor,Consultation,7,700
+2025-09-08,Kuala Lumpur,Facial,3,540
+2025-09-08,Kuala Lumpur,Laser,6,2700
+2025-09-08,Kuala Lumpur,Consultation,8,800
+2025-09-08,Penang,Facial,5,900
+2025-09-08,Penang,Laser,2,900
+2025-09-08,Penang,Consultation,5,500
+2025-09-09,Selangor,Facial,5,900
+2025-09-09,Selangor,Laser,4,1800
+2025-09-09,Selangor,Consultation,2,200
+2025-09-09,Kuala Lumpur,Facial,7,1260
+2025-09-09,Kuala Lumpur,Laser,7,3150
+2025-09-09,Kuala Lumpur,Consultation,6,600
+2025-09-09,Penang,Facial,5,900
+2025-09-09,Penang,Laser,2,900
+2025-09-09,Penang,Consultation,7,700
+2025-09-10,Selangor,Facial,8,1440
+2025-09-10,Selangor,Laser,10,4500
+2025-09-10,Selangor,Consultation,7,700
+2025-09-10,Kuala Lumpur,Facial,4,720
+2025-09-10,Kuala Lumpur,Laser,5,2250
+2025-09-10,Kuala Lumpur,Consultation,2,200
+2025-09-10,Penang,Facial,5,900
+2025-09-10,Penang,Laser,6,2700
+2025-09-10,Penang,Consultation,2,200
+2025-09-11,Selangor,Facial,3,540
+2025-09-11,Selangor,Laser,8,3600
+2025-09-11,Selangor,Consultation,5,500
+2025-09-11,Kuala Lumpur,Facial,6,1080
+2025-09-11,Kuala Lumpur,Laser,2,900
+2025-09-11,Kuala Lumpur,Consultation,9,900
+2025-09-11,Penang,Facial,2,360
+2025-09-11,Penang,Laser,7,3150
+2025-09-11,Penang,Consultation,6,600
+2025-09-12,Selangor,Facial,4,720
+2025-09-12,Selangor,Laser,6,2700
+2025-09-12,Selangor,Consultation,7,700
+2025-09-12,Kuala Lumpur,Facial,3,540
+2025-09-12,Kuala Lumpur,Laser,6,2700
+2025-09-12,Kuala Lumpur,Consultation,4,400
+2025-09-12,Penang,Facial,7,1260
+2025-09-12,Penang,Laser,8,3600
+2025-09-12,Penang,Consultation,9,900
+2025-09-13,Selangor,Facial,5,900
+2025-09-13,Selangor,Laser,6,2700
+2025-09-13,Selangor,Consultation,0,0
+2025-09-13,Kuala Lumpur,Facial,1,180
+2025-09-13,Kuala Lumpur,Laser,4,1800
+2025-09-13,Kuala Lumpur,Consultation,2,200
+2025-09-13,Penang,Facial,6,1080
+2025-09-13,Penang,Laser,6,2700
+2025-09-13,Penang,Consultation,5,500
+2025-09-14,Selangor,Facial,4,720
+2025-09-14,Selangor,Laser,6,2700
+2025-09-14,Selangor,Consultation,9,900
+2025-09-14,Kuala Lumpur,Facial,4,720
+2025-09-14,Kuala Lumpur,Laser,2,900
+2025-09-14,Kuala Lumpur,Consultation,2,200
+2025-09-14,Penang,Facial,4,720
+2025-09-14,Penang,Laser,8,3600
+2025-09-14,Penang,Consultation,3,300
+2025-09-15,Selangor,Facial,4,720
+2025-09-15,Selangor,Laser,4,1800
+2025-09-15,Selangor,Consultation,3,300
+2025-09-15,Kuala Lumpur,Facial,5,900
+2025-09-15,Kuala Lumpur,Laser,7,3150
+2025-09-15,Kuala Lumpur,Consultation,4,400
+2025-09-15,Penang,Facial,7,1260
+2025-09-15,Penang,Laser,5,2250
+2025-09-15,Penang,Consultation,7,700
+2025-09-16,Selangor,Facial,11,1980
+2025-09-16,Selangor,Laser,4,1800
+2025-09-16,Selangor,Consultation,6,600
+2025-09-16,Kuala Lumpur,Facial,7,1260
+2025-09-16,Kuala Lumpur,Laser,3,1350
+2025-09-16,Kuala Lumpur,Consultation,2,200
+2025-09-16,Penang,Facial,3,540
+2025-09-16,Penang,Laser,7,3150
+2025-09-16,Penang,Consultation,4,400
+2025-09-17,Selangor,Facial,10,1800
+2025-09-17,Selangor,Laser,3,1350
+2025-09-17,Selangor,Consultation,5,500
+2025-09-17,Kuala Lumpur,Facial,2,360
+2025-09-17,Kuala Lumpur,Laser,4,1800
+2025-09-17,Kuala Lumpur,Consultation,8,800
+2025-09-17,Penang,Facial,4,720
+2025-09-17,Penang,Laser,4,1800
+2025-09-17,Penang,Consultation,0,0
+2025-09-18,Selangor,Facial,4,720
+2025-09-18,Selangor,Laser,1,450
+2025-09-18,Selangor,Consultation,6,600
+2025-09-18,Kuala Lumpur,Facial,5,900
+2025-09-18,Kuala Lumpur,Laser,2,900
+2025-09-18,Kuala Lumpur,Consultation,5,500
+2025-09-18,Penang,Facial,9,1620
+2025-09-18,Penang,Laser,1,450
+2025-09-18,Penang,Consultation,3,300
+2025-09-19,Selangor,Facial,3,540
+2025-09-19,Selangor,Laser,5,2250
+2025-09-19,Selangor,Consultation,1,100
+2025-09-19,Kuala Lumpur,Facial,3,540
+2025-09-19,Kuala Lumpur,Laser,4,1800
+2025-09-19,Kuala Lumpur,Consultation,9,900
+2025-09-19,Penang,Facial,2,360
+2025-09-19,Penang,Laser,3,1350
+2025-09-19,Penang,Consultation,6,600
+2025-09-20,Selangor,Facial,6,1080
+2025-09-20,Selangor,Laser,4,1800
+2025-09-20,Selangor,Consultation,5,500
+2025-09-20,Kuala Lumpur,Facial,3,540
+2025-09-20,Kuala Lumpur,Laser,4,1800
+2025-09-20,Kuala Lumpur,Consultation,2,200
+2025-09-20,Penang,Facial,3,540
+2025-09-20,Penang,Laser,5,2250
+2025-09-20,Penang,Consultation,4,400
+2025-09-21,Selangor,Facial,4,720
+2025-09-21,Selangor,Laser,5,2250
+2025-09-21,Selangor,Consultation,7,700
+2025-09-21,Kuala Lumpur,Facial,7,1260
+2025-09-21,Kuala Lumpur,Laser,2,900
+2025-09-21,Kuala Lumpur,Consultation,7,700
+2025-09-21,Penang,Facial,8,1440
+2025-09-21,Penang,Laser,5,2250
+2025-09-21,Penang,Consultation,1,100
+2025-09-22,Selangor,Facial,9,1620
+2025-09-22,Selangor,Laser,8,3600
+2025-09-22,Selangor,Consultation,4,400
+2025-09-22,Kuala Lumpur,Facial,6,1080
+2025-09-22,Kuala Lumpur,Laser,7,3150
+2025-09-22,Kuala Lumpur,Consultation,4,400
+2025-09-22,Penang,Facial,8,1440
+2025-09-22,Penang,Laser,6,2700
+2025-09-22,Penang,Consultation,4,400
+2025-09-23,Selangor,Facial,5,900
+2025-09-23,Selangor,Laser,4,1800
+2025-09-23,Selangor,Consultation,3,300
+2025-09-23,Kuala Lumpur,Facial,6,1080
+2025-09-23,Kuala Lumpur,Laser,5,2250
+2025-09-23,Kuala Lumpur,Consultation,2,200
+2025-09-23,Penang,Facial,7,1260
+2025-09-23,Penang,Laser,3,1350
+2025-09-23,Penang,Consultation,7,700
+2025-09-24,Selangor,Facial,5,900
+2025-09-24,Selangor,Laser,4,1800
+2025-09-24,Selangor,Consultation,7,700
+2025-09-24,Kuala Lumpur,Facial,4,720
+2025-09-24,Kuala Lumpur,Laser,4,1800
+2025-09-24,Kuala Lumpur,Consultation,5,500
+2025-09-24,Penang,Facial,4,720
+2025-09-24,Penang,Laser,4,1800
+2025-09-24,Penang,Consultation,9,900
+2025-09-25,Selangor,Facial,2,360
+2025-09-25,Selangor,Laser,3,1350
+2025-09-25,Selangor,Consultation,5,500
+2025-09-25,Kuala Lumpur,Facial,5,900
+2025-09-25,Kuala Lumpur,Laser,4,1800
+2025-09-25,Kuala Lumpur,Consultation,6,600
+2025-09-25,Penang,Facial,1,180
+2025-09-25,Penang,Laser,3,1350
+2025-09-25,Penang,Consultation,7,700
+2025-09-26,Selangor,Facial,6,1080
+2025-09-26,Selangor,Laser,3,1350
+2025-09-26,Selangor,Consultation,7,700
+2025-09-26,Kuala Lumpur,Facial,5,900
+2025-09-26,Kuala Lumpur,Laser,9,4050
+2025-09-26,Kuala Lumpur,Consultation,4,400
+2025-09-26,Penang,Facial,5,900
+2025-09-26,Penang,Laser,7,3150
+2025-09-26,Penang,Consultation,7,700
+2025-09-27,Selangor,Facial,5,900
+2025-09-27,Selangor,Laser,2,900
+2025-09-27,Selangor,Consultation,11,1100
+2025-09-27,Kuala Lumpur,Facial,6,1080
+2025-09-27,Kuala Lumpur,Laser,4,1800
+2025-09-27,Kuala Lumpur,Consultation,1,100
+2025-09-27,Penang,Facial,5,900
+2025-09-27,Penang,Laser,5,2250
+2025-09-27,Penang,Consultation,8,800
+2025-09-28,Selangor,Facial,3,540
+2025-09-28,Selangor,Laser,8,3600
+2025-09-28,Selangor,Consultation,4,400
+2025-09-28,Kuala Lumpur,Facial,2,360
+2025-09-28,Kuala Lumpur,Laser,5,2250
+2025-09-28,Kuala Lumpur,Consultation,7,700
+2025-09-28,Penang,Facial,2,360
+2025-09-28,Penang,Laser,3,1350
+2025-09-28,Penang,Consultation,4,400
+2025-09-29,Selangor,Facial,3,540
+2025-09-29,Selangor,Laser,5,2250
+2025-09-29,Selangor,Consultation,7,700
+2025-09-29,Kuala Lumpur,Facial,5,900
+2025-09-29,Kuala Lumpur,Laser,7,3150
+2025-09-29,Kuala Lumpur,Consultation,10,1000
+2025-09-29,Penang,Facial,8,1440
+2025-09-29,Penang,Laser,6,2700
+2025-09-29,Penang,Consultation,4,400
+2025-09-30,Selangor,Facial,5,900
+2025-09-30,Selangor,Laser,8,3600
+2025-09-30,Selangor,Consultation,5,500
+2025-09-30,Kuala Lumpur,Facial,6,1080
+2025-09-30,Kuala Lumpur,Laser,7,3150
+2025-09-30,Kuala Lumpur,Consultation,2,200
+2025-09-30,Penang,Facial,5,900
+2025-09-30,Penang,Laser,1,450
+2025-09-30,Penang,Consultation,12,1200
+2025-10-01,Selangor,Facial,5,900
+2025-10-01,Selangor,Laser,4,1800
+2025-10-01,Selangor,Consultation,4,400
+2025-10-01,Kuala Lumpur,Facial,8,1440
+2025-10-01,Kuala Lumpur,Laser,4,1800
+2025-10-01,Kuala Lumpur,Consultation,2,200
+2025-10-01,Penang,Facial,10,1800
+2025-10-01,Penang,Laser,5,2250
+2025-10-01,Penang,Consultation,7,700
+2025-10-02,Selangor,Facial,5,900
+2025-10-02,Selangor,Laser,5,2250
+2025-10-02,Selangor,Consultation,4,400
+2025-10-02,Kuala Lumpur,Facial,3,540
+2025-10-02,Kuala Lumpur,Laser,7,3150
+2025-10-02,Kuala Lumpur,Consultation,7,700
+2025-10-02,Penang,Facial,10,1800
+2025-10-02,Penang,Laser,7,3150
+2025-10-02,Penang,Consultation,3,300
+2025-10-03,Selangor,Facial,7,1260
+2025-10-03,Selangor,Laser,3,1350
+2025-10-03,Selangor,Consultation,3,300
+2025-10-03,Kuala Lumpur,Facial,3,540
+2025-10-03,Kuala Lumpur,Laser,7,3150
+2025-10-03,Kuala Lumpur,Consultation,2,200
+2025-10-03,Penang,Facial,4,720
+2025-10-03,Penang,Laser,7,3150
+2025-10-03,Penang,Consultation,11,1100
+2025-10-04,Selangor,Facial,7,1260
+2025-10-04,Selangor,Laser,3,1350
+2025-10-04,Selangor,Consultation,4,400
+2025-10-04,Kuala Lumpur,Facial,6,1080
+2025-10-04,Kuala Lumpur,Laser,6,2700
+2025-10-04,Kuala Lumpur,Consultation,7,700
+2025-10-04,Penang,Facial,3,540
+2025-10-04,Penang,Laser,5,2250
+2025-10-04,Penang,Consultation,6,600
+2025-10-05,Selangor,Facial,3,540
+2025-10-05,Selangor,Laser,5,2250
+2025-10-05,Selangor,Consultation,13,1300
+2025-10-05,Kuala Lumpur,Facial,7,1260
+2025-10-05,Kuala Lumpur,Laser,10,4500
+2025-10-05,Kuala Lumpur,Consultation,8,800
+2025-10-05,Penang,Facial,6,1080
+2025-10-05,Penang,Laser,6,2700
+2025-10-05,Penang,Consultation,7,700
+2025-10-06,Selangor,Facial,6,1080
+2025-10-06,Selangor,Laser,6,2700
+2025-10-06,Selangor,Consultation,3,300
+2025-10-06,Kuala Lumpur,Facial,6,1080
+2025-10-06,Kuala Lumpur,Laser,7,3150
+2025-10-06,Kuala Lumpur,Consultation,3,300
+2025-10-06,Penang,Facial,5,900
+2025-10-06,Penang,Laser,5,2250
+2025-10-06,Penang,Consultation,6,600
+2025-10-07,Selangor,Facial,7,1260
+2025-10-07,Selangor,Laser,4,1800
+2025-10-07,Selangor,Consultation,5,500
+2025-10-07,Kuala Lumpur,Facial,3,540
+2025-10-07,Kuala Lumpur,Laser,3,1350
+2025-10-07,Kuala Lumpur,Consultation,3,300
+2025-10-07,Penang,Facial,7,1260
+2025-10-07,Penang,Laser,7,3150
+2025-10-07,Penang,Consultation,7,700
+2025-10-08,Selangor,Facial,3,540
+2025-10-08,Selangor,Laser,5,2250
+2025-10-08,Selangor,Consultation,4,400
+2025-10-08,Kuala Lumpur,Facial,7,1260
+2025-10-08,Kuala Lumpur,Laser,3,1350
+2025-10-08,Kuala Lumpur,Consultation,4,400
+2025-10-08,Penang,Facial,1,180
+2025-10-08,Penang,Laser,5,2250
+2025-10-08,Penang,Consultation,5,500
+2025-10-09,Selangor,Facial,5,900
+2025-10-09,Selangor,Laser,2,900
+2025-10-09,Selangor,Consultation,8,800
+2025-10-09,Kuala Lumpur,Facial,8,1440
+2025-10-09,Kuala Lumpur,Laser,5,2250
+2025-10-09,Kuala Lumpur,Consultation,2,200
+2025-10-09,Penang,Facial,5,900
+2025-10-09,Penang,Laser,4,1800
+2025-10-09,Penang,Consultation,2,200
+2025-10-10,Selangor,Facial,7,1260
+2025-10-10,Selangor,Laser,5,2250
+2025-10-10,Selangor,Consultation,8,800
+2025-10-10,Kuala Lumpur,Facial,4,720
+2025-10-10,Kuala Lumpur,Laser,3,1350
+2025-10-10,Kuala Lumpur,Consultation,8,800
+2025-10-10,Penang,Facial,4,720
+2025-10-10,Penang,Laser,5,2250
+2025-10-10,Penang,Consultation,3,300
+2025-10-11,Selangor,Facial,2,360
+2025-10-11,Selangor,Laser,6,2700
+2025-10-11,Selangor,Consultation,8,800
+2025-10-11,Kuala Lumpur,Facial,4,720
+2025-10-11,Kuala Lumpur,Laser,2,900
+2025-10-11,Kuala Lumpur,Consultation,7,700
+2025-10-11,Penang,Facial,2,360
+2025-10-11,Penang,Laser,8,3600
+2025-10-11,Penang,Consultation,7,700
+2025-10-12,Selangor,Facial,3,540
+2025-10-12,Selangor,Laser,6,2700
+2025-10-12,Selangor,Consultation,7,700
+2025-10-12,Kuala Lumpur,Facial,4,720
+2025-10-12,Kuala Lumpur,Laser,3,1350
+2025-10-12,Kuala Lumpur,Consultation,7,700
+2025-10-12,Penang,Facial,5,900
+2025-10-12,Penang,Laser,5,2250
+2025-10-12,Penang,Consultation,8,800
+2025-10-13,Selangor,Facial,4,720
+2025-10-13,Selangor,Laser,10,4500
+2025-10-13,Selangor,Consultation,9,900
+2025-10-13,Kuala Lumpur,Facial,5,900
+2025-10-13,Kuala Lumpur,Laser,8,3600
+2025-10-13,Kuala Lumpur,Consultation,2,200
+2025-10-13,Penang,Facial,10,1800
+2025-10-13,Penang,Laser,3,1350
+2025-10-13,Penang,Consultation,5,500
+2025-10-14,Selangor,Facial,3,540
+2025-10-14,Selangor,Laser,4,1800
+2025-10-14,Selangor,Consultation,3,300
+2025-10-14,Kuala Lumpur,Facial,7,1260
+2025-10-14,Kuala Lumpur,Laser,4,1800
+2025-10-14,Kuala Lumpur,Consultation,6,600
+2025-10-14,Penang,Facial,4,720
+2025-10-14,Penang,Laser,4,1800
+2025-10-14,Penang,Consultation,6,600
+2025-10-15,Selangor,Facial,2,360
+2025-10-15,Selangor,Laser,3,1350
+2025-10-15,Selangor,Consultation,3,300
+2025-10-15,Kuala Lumpur,Facial,5,900
+2025-10-15,Kuala Lumpur,Laser,6,2700
+2025-10-15,Kuala Lumpur,Consultation,7,700
+2025-10-15,Penang,Facial,6,1080
+2025-10-15,Penang,Laser,1,450
+2025-10-15,Penang,Consultation,5,500
+2025-10-16,Selangor,Facial,10,1800
+2025-10-16,Selangor,Laser,2,900
+2025-10-16,Selangor,Consultation,1,100
+2025-10-16,Kuala Lumpur,Facial,8,1440
+2025-10-16,Kuala Lumpur,Laser,6,2700
+2025-10-16,Kuala Lumpur,Consultation,3,300
+2025-10-16,Penang,Facial,3,540
+2025-10-16,Penang,Laser,5,2250
+2025-10-16,Penang,Consultation,5,500
+2025-10-17,Selangor,Facial,5,900
+2025-10-17,Selangor,Laser,3,1350
+2025-10-17,Selangor,Consultation,3,300
+2025-10-17,Kuala Lumpur,Facial,10,1800
+2025-10-17,Kuala Lumpur,Laser,3,1350
+2025-10-17,Kuala Lumpur,Consultation,5,500
+2025-10-17,Penang,Facial,2,360
+2025-10-17,Penang,Laser,0,0
+2025-10-17,Penang,Consultation,7,700
+2025-10-18,Selangor,Facial,3,540
+2025-10-18,Selangor,Laser,7,3150
+2025-10-18,Selangor,Consultation,2,200
+2025-10-18,Kuala Lumpur,Facial,6,1080
+2025-10-18,Kuala Lumpur,Laser,6,2700
+2025-10-18,Kuala Lumpur,Consultation,8,800
+2025-10-18,Penang,Facial,9,1620
+2025-10-18,Penang,Laser,3,1350
+2025-10-18,Penang,Consultation,3,300
+2025-10-19,Selangor,Facial,5,900
+2025-10-19,Selangor,Laser,11,4950
+2025-10-19,Selangor,Consultation,5,500
+2025-10-19,Kuala Lumpur,Facial,4,720
+2025-10-19,Kuala Lumpur,Laser,5,2250
+2025-10-19,Kuala Lumpur,Consultation,3,300
+2025-10-19,Penang,Facial,6,1080
+2025-10-19,Penang,Laser,5,2250
+2025-10-19,Penang,Consultation,8,800
+2025-10-20,Selangor,Facial,8,1440
+2025-10-20,Selangor,Laser,7,3150
+2025-10-20,Selangor,Consultation,3,300
+2025-10-20,Kuala Lumpur,Facial,4,720
+2025-10-20,Kuala Lumpur,Laser,3,1350
+2025-10-20,Kuala Lumpur,Consultation,7,700
+2025-10-20,Penang,Facial,6,1080
+2025-10-20,Penang,Laser,5,2250
+2025-10-20,Penang,Consultation,1,100
+2025-10-21,Selangor,Facial,0,0
+2025-10-21,Selangor,Laser,2,900
+2025-10-21,Selangor,Consultation,4,400
+2025-10-21,Kuala Lumpur,Facial,3,540
+2025-10-21,Kuala Lumpur,Laser,6,2700
+2025-10-21,Kuala Lumpur,Consultation,6,600
+2025-10-21,Penang,Facial,5,900
+2025-10-21,Penang,Laser,5,2250
+2025-10-21,Penang,Consultation,5,500
+2025-10-22,Selangor,Facial,3,540
+2025-10-22,Selangor,Laser,9,4050
+2025-10-22,Selangor,Consultation,5,500
+2025-10-22,Kuala Lumpur,Facial,9,1620
+2025-10-22,Kuala Lumpur,Laser,8,3600
+2025-10-22,Kuala Lumpur,Consultation,9,900
+2025-10-22,Penang,Facial,2,360
+2025-10-22,Penang,Laser,4,1800
+2025-10-22,Penang,Consultation,5,500
+2025-10-23,Selangor,Facial,5,900
+2025-10-23,Selangor,Laser,6,2700
+2025-10-23,Selangor,Consultation,4,400
+2025-10-23,Kuala Lumpur,Facial,3,540
+2025-10-23,Kuala Lumpur,Laser,3,1350
+2025-10-23,Kuala Lumpur,Consultation,10,1000
+2025-10-23,Penang,Facial,4,720
+2025-10-23,Penang,Laser,6,2700
+2025-10-23,Penang,Consultation,7,700
+2025-10-24,Selangor,Facial,4,720
+2025-10-24,Selangor,Laser,4,1800
+2025-10-24,Selangor,Consultation,2,200
+2025-10-24,Kuala Lumpur,Facial,5,900
+2025-10-24,Kuala Lumpur,Laser,5,2250
+2025-10-24,Kuala Lumpur,Consultation,4,400
+2025-10-24,Penang,Facial,7,1260
+2025-10-24,Penang,Laser,6,2700
+2025-10-24,Penang,Consultation,1,100
+2025-10-25,Selangor,Facial,4,720
+2025-10-25,Selangor,Laser,7,3150
+2025-10-25,Selangor,Consultation,4,400
+2025-10-25,Kuala Lumpur,Facial,4,720
+2025-10-25,Kuala Lumpur,Laser,5,2250
+2025-10-25,Kuala Lumpur,Consultation,3,300
+2025-10-25,Penang,Facial,6,1080
+2025-10-25,Penang,Laser,3,1350
+2025-10-25,Penang,Consultation,4,400
+2025-10-26,Selangor,Facial,3,540
+2025-10-26,Selangor,Laser,5,2250
+2025-10-26,Selangor,Consultation,5,500
+2025-10-26,Kuala Lumpur,Facial,10,1800
+2025-10-26,Kuala Lumpur,Laser,4,1800
+2025-10-26,Kuala Lumpur,Consultation,5,500
+2025-10-26,Penang,Facial,4,720
+2025-10-26,Penang,Laser,5,2250
+2025-10-26,Penang,Consultation,4,400
+2025-10-27,Selangor,Facial,7,1260
+2025-10-27,Selangor,Laser,2,900
+2025-10-27,Selangor,Consultation,7,700
+2025-10-27,Kuala Lumpur,Facial,4,720
+2025-10-27,Kuala Lumpur,Laser,11,4950
+2025-10-27,Kuala Lumpur,Consultation,8,800
+2025-10-27,Penang,Facial,2,360
+2025-10-27,Penang,Laser,7,3150
+2025-10-27,Penang,Consultation,6,600
+2025-10-28,Selangor,Facial,6,1080
+2025-10-28,Selangor,Laser,2,900
+2025-10-28,Selangor,Consultation,6,600
+2025-10-28,Kuala Lumpur,Facial,3,540
+2025-10-28,Kuala Lumpur,Laser,3,1350
+2025-10-28,Kuala Lumpur,Consultation,9,900
+2025-10-28,Penang,Facial,6,1080
+2025-10-28,Penang,Laser,4,1800
+2025-10-28,Penang,Consultation,3,300
+2025-10-29,Selangor,Facial,6,1080
+2025-10-29,Selangor,Laser,9,4050
+2025-10-29,Selangor,Consultation,3,300
+2025-10-29,Kuala Lumpur,Facial,2,360
+2025-10-29,Kuala Lumpur,Laser,5,2250
+2025-10-29,Kuala Lumpur,Consultation,4,400
+2025-10-29,Penang,Facial,8,1440
+2025-10-29,Penang,Laser,4,1800
+2025-10-29,Penang,Consultation,6,600
+2025-10-30,Selangor,Facial,2,360
+2025-10-30,Selangor,Laser,5,2250
+2025-10-30,Selangor,Consultation,9,900
+2025-10-30,Kuala Lumpur,Facial,5,900
+2025-10-30,Kuala Lumpur,Laser,2,900
+2025-10-30,Kuala Lumpur,Consultation,6,600
+2025-10-30,Penang,Facial,4,720
+2025-10-30,Penang,Laser,5,2250
+2025-10-30,Penang,Consultation,7,700
+2025-10-31,Selangor,Facial,2,360
+2025-10-31,Selangor,Laser,8,3600
+2025-10-31,Selangor,Consultation,4,400
+2025-10-31,Kuala Lumpur,Facial,10,1800
+2025-10-31,Kuala Lumpur,Laser,7,3150
+2025-10-31,Kuala Lumpur,Consultation,2,200
+2025-10-31,Penang,Facial,4,720
+2025-10-31,Penang,Laser,6,2700
+2025-10-31,Penang,Consultation,8,800
+2025-11-01,Selangor,Facial,6,1080
+2025-11-01,Selangor,Laser,5,2250
+2025-11-01,Selangor,Consultation,8,800
+2025-11-01,Kuala Lumpur,Facial,9,1620
+2025-11-01,Kuala Lumpur,Laser,2,900
+2025-11-01,Kuala Lumpur,Consultation,5,500
+2025-11-01,Penang,Facial,8,1440
+2025-11-01,Penang,Laser,8,3600
+2025-11-01,Penang,Consultation,4,400
+2025-11-02,Selangor,Facial,8,1440
+2025-11-02,Selangor,Laser,4,1800
+2025-11-02,Selangor,Consultation,4,400
+2025-11-02,Kuala Lumpur,Facial,9,1620
+2025-11-02,Kuala Lumpur,Laser,5,2250
+2025-11-02,Kuala Lumpur,Consultation,5,500
+2025-11-02,Penang,Facial,2,360
+2025-11-02,Penang,Laser,4,1800
+2025-11-02,Penang,Consultation,9,900
+2025-11-03,Selangor,Facial,11,1980
+2025-11-03,Selangor,Laser,4,1800
+2025-11-03,Selangor,Consultation,4,400
+2025-11-03,Kuala Lumpur,Facial,9,1620
+2025-11-03,Kuala Lumpur,Laser,6,2700
+2025-11-03,Kuala Lumpur,Consultation,4,400
+2025-11-03,Penang,Facial,6,1080
+2025-11-03,Penang,Laser,3,1350
+2025-11-03,Penang,Consultation,7,700
+2025-11-04,Selangor,Facial,7,1260
+2025-11-04,Selangor,Laser,4,1800
+2025-11-04,Selangor,Consultation,1,100
+2025-11-04,Kuala Lumpur,Facial,5,900
+2025-11-04,Kuala Lumpur,Laser,2,900
+2025-11-04,Kuala Lumpur,Consultation,2,200
+2025-11-04,Penang,Facial,4,720
+2025-11-04,Penang,Laser,1,450
+2025-11-04,Penang,Consultation,8,800
+2025-11-05,Selangor,Facial,1,180
+2025-11-05,Selangor,Laser,4,1800
+2025-11-05,Selangor,Consultation,3,300
+2025-11-05,Kuala Lumpur,Facial,5,900
+2025-11-05,Kuala Lumpur,Laser,7,3150
+2025-11-05,Kuala Lumpur,Consultation,7,700
+2025-11-05,Penang,Facial,4,720
+2025-11-05,Penang,Laser,7,3150
+2025-11-05,Penang,Consultation,6,600
+2025-11-06,Selangor,Facial,8,1440
+2025-11-06,Selangor,Laser,7,3150
+2025-11-06,Selangor,Consultation,5,500
+2025-11-06,Kuala Lumpur,Facial,3,540
+2025-11-06,Kuala Lumpur,Laser,5,2250
+2025-11-06,Kuala Lumpur,Consultation,3,300
+2025-11-06,Penang,Facial,3,540
+2025-11-06,Penang,Laser,5,2250
+2025-11-06,Penang,Consultation,3,300
+2025-11-07,Selangor,Facial,7,1260
+2025-11-07,Selangor,Laser,7,3150
+2025-11-07,Selangor,Consultation,7,700
+2025-11-07,Kuala Lumpur,Facial,3,540
+2025-11-07,Kuala Lumpur,Laser,8,3600
+2025-11-07,Kuala Lumpur,Consultation,7,700
+2025-11-07,Penang,Facial,8,1440
+2025-11-07,Penang,Laser,0,0
+2025-11-07,Penang,Consultation,4,400
+2025-11-08,Selangor,Facial,4,720
+2025-11-08,Selangor,Laser,5,2250
+2025-11-08,Selangor,Consultation,5,500
+2025-11-08,Kuala Lumpur,Facial,8,1440
+2025-11-08,Kuala Lumpur,Laser,5,2250
+2025-11-08,Kuala Lumpur,Consultation,7,700
+2025-11-08,Penang,Facial,7,1260
+2025-11-08,Penang,Laser,6,2700
+2025-11-08,Penang,Consultation,3,300
+2025-11-09,Selangor,Facial,5,900
+2025-11-09,Selangor,Laser,4,1800
+2025-11-09,Selangor,Consultation,8,800
+2025-11-09,Kuala Lumpur,Facial,7,1260
+2025-11-09,Kuala Lumpur,Laser,2,900
+2025-11-09,Kuala Lumpur,Consultation,6,600
+2025-11-09,Penang,Facial,8,1440
+2025-11-09,Penang,Laser,4,1800
+2025-11-09,Penang,Consultation,3,300
+2025-11-10,Selangor,Facial,8,1440
+2025-11-10,Selangor,Laser,3,1350
+2025-11-10,Selangor,Consultation,2,200
+2025-11-10,Kuala Lumpur,Facial,4,720
+2025-11-10,Kuala Lumpur,Laser,6,2700
+2025-11-10,Kuala Lumpur,Consultation,5,500
+2025-11-10,Penang,Facial,5,900
+2025-11-10,Penang,Laser,1,450
+2025-11-10,Penang,Consultation,7,700
+2025-11-11,Selangor,Facial,4,720
+2025-11-11,Selangor,Laser,3,1350
+2025-11-11,Selangor,Consultation,4,400
+2025-11-11,Kuala Lumpur,Facial,3,540
+2025-11-11,Kuala Lumpur,Laser,4,1800
+2025-11-11,Kuala Lumpur,Consultation,3,300
+2025-11-11,Penang,Facial,8,1440
+2025-11-11,Penang,Laser,6,2700
+2025-11-11,Penang,Consultation,4,400
+2025-11-12,Selangor,Facial,4,720
+2025-11-12,Selangor,Laser,4,1800
+2025-11-12,Selangor,Consultation,7,700
+2025-11-12,Kuala Lumpur,Facial,8,1440
+2025-11-12,Kuala Lumpur,Laser,2,900
+2025-11-12,Kuala Lumpur,Consultation,8,800
+2025-11-12,Penang,Facial,5,900
+2025-11-12,Penang,Laser,7,3150
+2025-11-12,Penang,Consultation,2,200
+2025-11-13,Selangor,Facial,3,540
+2025-11-13,Selangor,Laser,2,900
+2025-11-13,Selangor,Consultation,6,600
+2025-11-13,Kuala Lumpur,Facial,3,540
+2025-11-13,Kuala Lumpur,Laser,6,2700
+2025-11-13,Kuala Lumpur,Consultation,6,600
+2025-11-13,Penang,Facial,7,1260
+2025-11-13,Penang,Laser,3,1350
+2025-11-13,Penang,Consultation,5,500
+2025-11-14,Selangor,Facial,4,720
+2025-11-14,Selangor,Laser,10,4500
+2025-11-14,Selangor,Consultation,8,800
+2025-11-14,Kuala Lumpur,Facial,2,360
+2025-11-14,Kuala Lumpur,Laser,4,1800
+2025-11-14,Kuala Lumpur,Consultation,5,500
+2025-11-14,Penang,Facial,8,1440
+2025-11-14,Penang,Laser,3,1350
+2025-11-14,Penang,Consultation,4,400
+2025-11-15,Selangor,Facial,2,360
+2025-11-15,Selangor,Laser,2,900
+2025-11-15,Selangor,Consultation,2,200
+2025-11-15,Kuala Lumpur,Facial,8,1440
+2025-11-15,Kuala Lumpur,Laser,6,2700
+2025-11-15,Kuala Lumpur,Consultation,4,400
+2025-11-15,Penang,Facial,6,1080
+2025-11-15,Penang,Laser,9,4050
+2025-11-15,Penang,Consultation,1,100
+2025-11-16,Selangor,Facial,7,1260
+2025-11-16,Selangor,Laser,4,1800
+2025-11-16,Selangor,Consultation,3,300
+2025-11-16,Kuala Lumpur,Facial,11,1980
+2025-11-16,Kuala Lumpur,Laser,5,2250
+2025-11-16,Kuala Lumpur,Consultation,6,600
+2025-11-16,Penang,Facial,7,1260
+2025-11-16,Penang,Laser,3,1350
+2025-11-16,Penang,Consultation,11,1100
+2025-11-17,Selangor,Facial,3,540
+2025-11-17,Selangor,Laser,3,1350
+2025-11-17,Selangor,Consultation,7,700
+2025-11-17,Kuala Lumpur,Facial,5,900
+2025-11-17,Kuala Lumpur,Laser,4,1800
+2025-11-17,Kuala Lumpur,Consultation,6,600
+2025-11-17,Penang,Facial,4,720
+2025-11-17,Penang,Laser,5,2250
+2025-11-17,Penang,Consultation,2,200
+2025-11-18,Selangor,Facial,4,720
+2025-11-18,Selangor,Laser,6,2700
+2025-11-18,Selangor,Consultation,7,700
+2025-11-18,Kuala Lumpur,Facial,7,1260
+2025-11-18,Kuala Lumpur,Laser,3,1350
+2025-11-18,Kuala Lumpur,Consultation,3,300
+2025-11-18,Penang,Facial,3,540
+2025-11-18,Penang,Laser,3,1350
+2025-11-18,Penang,Consultation,5,500
+2025-11-19,Selangor,Facial,5,900
+2025-11-19,Selangor,Laser,3,1350
+2025-11-19,Selangor,Consultation,4,400
+2025-11-19,Kuala Lumpur,Facial,4,720
+2025-11-19,Kuala Lumpur,Laser,2,900
+2025-11-19,Kuala Lumpur,Consultation,2,200
+2025-11-19,Penang,Facial,5,900
+2025-11-19,Penang,Laser,7,3150
+2025-11-19,Penang,Consultation,7,700
+2025-11-20,Selangor,Facial,4,720
+2025-11-20,Selangor,Laser,1,450
+2025-11-20,Selangor,Consultation,5,500
+2025-11-20,Kuala Lumpur,Facial,5,900
+2025-11-20,Kuala Lumpur,Laser,7,3150
+2025-11-20,Kuala Lumpur,Consultation,2,200
+2025-11-20,Penang,Facial,6,1080
+2025-11-20,Penang,Laser,5,2250
+2025-11-20,Penang,Consultation,2,200
+2025-11-21,Selangor,Facial,5,900
+2025-11-21,Selangor,Laser,2,900
+2025-11-21,Selangor,Consultation,9,900
+2025-11-21,Kuala Lumpur,Facial,2,360
+2025-11-21,Kuala Lumpur,Laser,5,2250
+2025-11-21,Kuala Lumpur,Consultation,3,300
+2025-11-21,Penang,Facial,1,180
+2025-11-21,Penang,Laser,6,2700
+2025-11-21,Penang,Consultation,6,600
+2025-11-22,Selangor,Facial,7,1260
+2025-11-22,Selangor,Laser,11,4950
+2025-11-22,Selangor,Consultation,2,200
+2025-11-22,Kuala Lumpur,Facial,8,1440
+2025-11-22,Kuala Lumpur,Laser,5,2250
+2025-11-22,Kuala Lumpur,Consultation,3,300
+2025-11-22,Penang,Facial,2,360
+2025-11-22,Penang,Laser,6,2700
+2025-11-22,Penang,Consultation,6,600
+2025-11-23,Selangor,Facial,5,900
+2025-11-23,Selangor,Laser,4,1800
+2025-11-23,Selangor,Consultation,5,500
+2025-11-23,Kuala Lumpur,Facial,4,720
+2025-11-23,Kuala Lumpur,Laser,6,2700
+2025-11-23,Kuala Lumpur,Consultation,8,800
+2025-11-23,Penang,Facial,4,720
+2025-11-23,Penang,Laser,10,4500
+2025-11-23,Penang,Consultation,7,700
+2025-11-24,Selangor,Facial,6,1080
+2025-11-24,Selangor,Laser,7,3150
+2025-11-24,Selangor,Consultation,4,400
+2025-11-24,Kuala Lumpur,Facial,2,360
+2025-11-24,Kuala Lumpur,Laser,6,2700
+2025-11-24,Kuala Lumpur,Consultation,2,200
+2025-11-24,Penang,Facial,2,360
+2025-11-24,Penang,Laser,1,450
+2025-11-24,Penang,Consultation,4,400
+2025-11-25,Selangor,Facial,5,900
+2025-11-25,Selangor,Laser,3,1350
+2025-11-25,Selangor,Consultation,4,400
+2025-11-25,Kuala Lumpur,Facial,6,1080
+2025-11-25,Kuala Lumpur,Laser,4,1800
+2025-11-25,Kuala Lumpur,Consultation,5,500
+2025-11-25,Penang,Facial,1,180
+2025-11-25,Penang,Laser,5,2250
+2025-11-25,Penang,Consultation,3,300
+2025-11-26,Selangor,Facial,5,900
+2025-11-26,Selangor,Laser,8,3600
+2025-11-26,Selangor,Consultation,4,400
+2025-11-26,Kuala Lumpur,Facial,3,540
+2025-11-26,Kuala Lumpur,Laser,5,2250
+2025-11-26,Kuala Lumpur,Consultation,6,600
+2025-11-26,Penang,Facial,7,1260
+2025-11-26,Penang,Laser,4,1800
+2025-11-26,Penang,Consultation,6,600
+2025-11-27,Selangor,Facial,6,1080
+2025-11-27,Selangor,Laser,7,3150
+2025-11-27,Selangor,Consultation,4,400
+2025-11-27,Kuala Lumpur,Facial,4,720
+2025-11-27,Kuala Lumpur,Laser,5,2250
+2025-11-27,Kuala Lumpur,Consultation,3,300
+2025-11-27,Penang,Facial,3,540
+2025-11-27,Penang,Laser,4,1800
+2025-11-27,Penang,Consultation,6,600
+2025-11-28,Selangor,Facial,4,720
+2025-11-28,Selangor,Laser,4,1800
+2025-11-28,Selangor,Consultation,8,800
+2025-11-28,Kuala Lumpur,Facial,3,540
+2025-11-28,Kuala Lumpur,Laser,5,2250
+2025-11-28,Kuala Lumpur,Consultation,9,900
+2025-11-28,Penang,Facial,5,900
+2025-11-28,Penang,Laser,5,2250
+2025-11-28,Penang,Consultation,3,300
+2025-11-29,Selangor,Facial,8,1440
+2025-11-29,Selangor,Laser,5,2250
+2025-11-29,Selangor,Consultation,6,600
+2025-11-29,Kuala Lumpur,Facial,4,720
+2025-11-29,Kuala Lumpur,Laser,6,2700
+2025-11-29,Kuala Lumpur,Consultation,2,200
+2025-11-29,Penang,Facial,4,720
+2025-11-29,Penang,Laser,1,450
+2025-11-29,Penang,Consultation,4,400
+2025-11-30,Selangor,Facial,4,720
+2025-11-30,Selangor,Laser,9,4050
+2025-11-30,Selangor,Consultation,2,200
+2025-11-30,Kuala Lumpur,Facial,3,540
+2025-11-30,Kuala Lumpur,Laser,6,2700
+2025-11-30,Kuala Lumpur,Consultation,6,600
+2025-11-30,Penang,Facial,4,720
+2025-11-30,Penang,Laser,6,2700
+2025-11-30,Penang,Consultation,9,900
+2025-12-01,Selangor,Facial,3,540
+2025-12-01,Selangor,Laser,7,3150
+2025-12-01,Selangor,Consultation,3,300
+2025-12-01,Kuala Lumpur,Facial,4,720
+2025-12-01,Kuala Lumpur,Laser,4,1800
+2025-12-01,Kuala Lumpur,Consultation,3,300
+2025-12-01,Penang,Facial,8,1440
+2025-12-01,Penang,Laser,3,1350
+2025-12-01,Penang,Consultation,9,900
+2025-12-02,Selangor,Facial,7,1260
+2025-12-02,Selangor,Laser,6,2700
+2025-12-02,Selangor,Consultation,5,500
+2025-12-02,Kuala Lumpur,Facial,5,900
+2025-12-02,Kuala Lumpur,Laser,7,3150
+2025-12-02,Kuala Lumpur,Consultation,5,500
+2025-12-02,Penang,Facial,12,2160
+2025-12-02,Penang,Laser,4,1800
+2025-12-02,Penang,Consultation,6,600
+2025-12-03,Selangor,Facial,4,720
+2025-12-03,Selangor,Laser,4,1800
+2025-12-03,Selangor,Consultation,7,700
+2025-12-03,Kuala Lumpur,Facial,1,180
+2025-12-03,Kuala Lumpur,Laser,3,1350
+2025-12-03,Kuala Lumpur,Consultation,5,500
+2025-12-03,Penang,Facial,7,1260
+2025-12-03,Penang,Laser,1,450
+2025-12-03,Penang,Consultation,7,700
+2025-12-04,Selangor,Facial,2,360
+2025-12-04,Selangor,Laser,3,1350
+2025-12-04,Selangor,Consultation,5,500
+2025-12-04,Kuala Lumpur,Facial,4,720
+2025-12-04,Kuala Lumpur,Laser,4,1800
+2025-12-04,Kuala Lumpur,Consultation,6,600
+2025-12-04,Penang,Facial,5,900
+2025-12-04,Penang,Laser,3,1350
+2025-12-04,Penang,Consultation,6,600
+2025-12-05,Selangor,Facial,11,1980
+2025-12-05,Selangor,Laser,6,2700
+2025-12-05,Selangor,Consultation,6,600
+2025-12-05,Kuala Lumpur,Facial,5,900
+2025-12-05,Kuala Lumpur,Laser,3,1350
+2025-12-05,Kuala Lumpur,Consultation,5,500
+2025-12-05,Penang,Facial,5,900
+2025-12-05,Penang,Laser,4,1800
+2025-12-05,Penang,Consultation,2,200
+2025-12-06,Selangor,Facial,5,900
+2025-12-06,Selangor,Laser,3,1350
+2025-12-06,Selangor,Consultation,4,400
+2025-12-06,Kuala Lumpur,Facial,3,540
+2025-12-06,Kuala Lumpur,Laser,7,3150
+2025-12-06,Kuala Lumpur,Consultation,4,400
+2025-12-06,Penang,Facial,4,720
+2025-12-06,Penang,Laser,5,2250
+2025-12-06,Penang,Consultation,2,200
+2025-12-07,Selangor,Facial,2,360
+2025-12-07,Selangor,Laser,4,1800
+2025-12-07,Selangor,Consultation,6,600
+2025-12-07,Kuala Lumpur,Facial,5,900
+2025-12-07,Kuala Lumpur,Laser,3,1350
+2025-12-07,Kuala Lumpur,Consultation,5,500
+2025-12-07,Penang,Facial,5,900
+2025-12-07,Penang,Laser,4,1800
+2025-12-07,Penang,Consultation,6,600
+2025-12-08,Selangor,Facial,7,1260
+2025-12-08,Selangor,Laser,6,2700
+2025-12-08,Selangor,Consultation,8,800
+2025-12-08,Kuala Lumpur,Facial,7,1260
+2025-12-08,Kuala Lumpur,Laser,5,2250
+2025-12-08,Kuala Lumpur,Consultation,3,300
+2025-12-08,Penang,Facial,7,1260
+2025-12-08,Penang,Laser,5,2250
+2025-12-08,Penang,Consultation,4,400
+2025-12-09,Selangor,Facial,4,720
+2025-12-09,Selangor,Laser,8,3600
+2025-12-09,Selangor,Consultation,4,400
+2025-12-09,Kuala Lumpur,Facial,4,720
+2025-12-09,Kuala Lumpur,Laser,5,2250
+2025-12-09,Kuala Lumpur,Consultation,3,300
+2025-12-09,Penang,Facial,5,900
+2025-12-09,Penang,Laser,5,2250
+2025-12-09,Penang,Consultation,5,500
+2025-12-10,Selangor,Facial,7,1260
+2025-12-10,Selangor,Laser,4,1800
+2025-12-10,Selangor,Consultation,7,700
+2025-12-10,Kuala Lumpur,Facial,5,900
+2025-12-10,Kuala Lumpur,Laser,5,2250
+2025-12-10,Kuala Lumpur,Consultation,5,500
+2025-12-10,Penang,Facial,6,1080
+2025-12-10,Penang,Laser,3,1350
+2025-12-10,Penang,Consultation,1,100
+2025-12-11,Selangor,Facial,9,1620
+2025-12-11,Selangor,Laser,4,1800
+2025-12-11,Selangor,Consultation,4,400
+2025-12-11,Kuala Lumpur,Facial,5,900
+2025-12-11,Kuala Lumpur,Laser,9,4050
+2025-12-11,Kuala Lumpur,Consultation,4,400
+2025-12-11,Penang,Facial,5,900
+2025-12-11,Penang,Laser,6,2700
+2025-12-11,Penang,Consultation,8,800
+2025-12-12,Selangor,Facial,4,720
+2025-12-12,Selangor,Laser,6,2700
+2025-12-12,Selangor,Consultation,7,700
+2025-12-12,Kuala Lumpur,Facial,5,900
+2025-12-12,Kuala Lumpur,Laser,6,2700
+2025-12-12,Kuala Lumpur,Consultation,4,400
+2025-12-12,Penang,Facial,6,1080
+2025-12-12,Penang,Laser,7,3150
+2025-12-12,Penang,Consultation,6,600
+2025-12-13,Selangor,Facial,5,900
+2025-12-13,Selangor,Laser,5,2250
+2025-12-13,Selangor,Consultation,3,300
+2025-12-13,Kuala Lumpur,Facial,2,360
+2025-12-13,Kuala Lumpur,Laser,5,2250
+2025-12-13,Kuala Lumpur,Consultation,5,500
+2025-12-13,Penang,Facial,4,720
+2025-12-13,Penang,Laser,4,1800
+2025-12-13,Penang,Consultation,3,300
+2025-12-14,Selangor,Facial,4,720
+2025-12-14,Selangor,Laser,7,3150
+2025-12-14,Selangor,Consultation,4,400
+2025-12-14,Kuala Lumpur,Facial,8,1440
+2025-12-14,Kuala Lumpur,Laser,7,3150
+2025-12-14,Kuala Lumpur,Consultation,6,600
+2025-12-14,Penang,Facial,5,900
+2025-12-14,Penang,Laser,11,4950
+2025-12-14,Penang,Consultation,2,200
+2025-12-15,Selangor,Facial,2,360
+2025-12-15,Selangor,Laser,7,3150
+2025-12-15,Selangor,Consultation,3,300
+2025-12-15,Kuala Lumpur,Facial,4,720
+2025-12-15,Kuala Lumpur,Laser,2,900
+2025-12-15,Kuala Lumpur,Consultation,6,600
+2025-12-15,Penang,Facial,5,900
+2025-12-15,Penang,Laser,5,2250
+2025-12-15,Penang,Consultation,6,600
+2025-12-16,Selangor,Facial,1,180
+2025-12-16,Selangor,Laser,8,3600
+2025-12-16,Selangor,Consultation,3,300
+2025-12-16,Kuala Lumpur,Facial,6,1080
+2025-12-16,Kuala Lumpur,Laser,7,3150
+2025-12-16,Kuala Lumpur,Consultation,5,500
+2025-12-16,Penang,Facial,3,540
+2025-12-16,Penang,Laser,4,1800
+2025-12-16,Penang,Consultation,2,200
+2025-12-17,Selangor,Facial,2,360
+2025-12-17,Selangor,Laser,5,2250
+2025-12-17,Selangor,Consultation,2,200
+2025-12-17,Kuala Lumpur,Facial,5,900
+2025-12-17,Kuala Lumpur,Laser,7,3150
+2025-12-17,Kuala Lumpur,Consultation,7,700
+2025-12-17,Penang,Facial,4,720
+2025-12-17,Penang,Laser,3,1350
+2025-12-17,Penang,Consultation,6,600
+2025-12-18,Selangor,Facial,3,540
+2025-12-18,Selangor,Laser,7,3150
+2025-12-18,Selangor,Consultation,3,300
+2025-12-18,Kuala Lumpur,Facial,8,1440
+2025-12-18,Kuala Lumpur,Laser,4,1800
+2025-12-18,Kuala Lumpur,Consultation,5,500
+2025-12-18,Penang,Facial,6,1080
+2025-12-18,Penang,Laser,5,2250
+2025-12-18,Penang,Consultation,4,400
+2025-12-19,Selangor,Facial,5,900
+2025-12-19,Selangor,Laser,3,1350
+2025-12-19,Selangor,Consultation,5,500
+2025-12-19,Kuala Lumpur,Facial,4,720
+2025-12-19,Kuala Lumpur,Laser,5,2250
+2025-12-19,Kuala Lumpur,Consultation,3,300
+2025-12-19,Penang,Facial,5,900
+2025-12-19,Penang,Laser,8,3600
+2025-12-19,Penang,Consultation,4,400
+2025-12-20,Selangor,Facial,4,720
+2025-12-20,Selangor,Laser,5,2250
+2025-12-20,Selangor,Consultation,5,500
+2025-12-20,Kuala Lumpur,Facial,13,2340
+2025-12-20,Kuala Lumpur,Laser,7,3150
+2025-12-20,Kuala Lumpur,Consultation,10,1000
+2025-12-20,Penang,Facial,3,540
+2025-12-20,Penang,Laser,2,900
+2025-12-20,Penang,Consultation,3,300
+2025-12-21,Selangor,Facial,2,360
+2025-12-21,Selangor,Laser,7,3150
+2025-12-21,Selangor,Consultation,8,800
+2025-12-21,Kuala Lumpur,Facial,3,540
+2025-12-21,Kuala Lumpur,Laser,8,3600
+2025-12-21,Kuala Lumpur,Consultation,3,300
+2025-12-21,Penang,Facial,5,900
+2025-12-21,Penang,Laser,9,4050
+2025-12-21,Penang,Consultation,4,400
+2025-12-22,Selangor,Facial,3,540
+2025-12-22,Selangor,Laser,7,3150
+2025-12-22,Selangor,Consultation,6,600
+2025-12-22,Kuala Lumpur,Facial,8,1440
+2025-12-22,Kuala Lumpur,Laser,8,3600
+2025-12-22,Kuala Lumpur,Consultation,2,200
+2025-12-22,Penang,Facial,3,540
+2025-12-22,Penang,Laser,5,2250
+2025-12-22,Penang,Consultation,3,300
+2025-12-23,Selangor,Facial,4,720
+2025-12-23,Selangor,Laser,2,900
+2025-12-23,Selangor,Consultation,4,400
+2025-12-23,Kuala Lumpur,Facial,10,1800
+2025-12-23,Kuala Lumpur,Laser,7,3150
+2025-12-23,Kuala Lumpur,Consultation,9,900
+2025-12-23,Penang,Facial,8,1440
+2025-12-23,Penang,Laser,2,900
+2025-12-23,Penang,Consultation,5,500
+2025-12-24,Selangor,Facial,8,1440
+2025-12-24,Selangor,Laser,5,2250
+2025-12-24,Selangor,Consultation,3,300
+2025-12-24,Kuala Lumpur,Facial,4,720
+2025-12-24,Kuala Lumpur,Laser,3,1350
+2025-12-24,Kuala Lumpur,Consultation,6,600
+2025-12-24,Penang,Facial,2,360
+2025-12-24,Penang,Laser,3,1350
+2025-12-24,Penang,Consultation,3,300
+2025-12-25,Selangor,Facial,3,540
+2025-12-25,Selangor,Laser,1,450
+2025-12-25,Selangor,Consultation,5,500
+2025-12-25,Kuala Lumpur,Facial,8,1440
+2025-12-25,Kuala Lumpur,Laser,5,2250
+2025-12-25,Kuala Lumpur,Consultation,1,100
+2025-12-25,Penang,Facial,5,900
+2025-12-25,Penang,Laser,5,2250
+2025-12-25,Penang,Consultation,2,200
+2025-12-26,Selangor,Facial,9,1620
+2025-12-26,Selangor,Laser,5,2250
+2025-12-26,Selangor,Consultation,10,1000
+2025-12-26,Kuala Lumpur,Facial,4,720
+2025-12-26,Kuala Lumpur,Laser,3,1350
+2025-12-26,Kuala Lumpur,Consultation,7,700
+2025-12-26,Penang,Facial,10,1800
+2025-12-26,Penang,Laser,2,900
+2025-12-26,Penang,Consultation,3,300
+2025-12-27,Selangor,Facial,6,1080
+2025-12-27,Selangor,Laser,5,2250
+2025-12-27,Selangor,Consultation,4,400
+2025-12-27,Kuala Lumpur,Facial,3,540
+2025-12-27,Kuala Lumpur,Laser,2,900
+2025-12-27,Kuala Lumpur,Consultation,6,600
+2025-12-27,Penang,Facial,4,720
+2025-12-27,Penang,Laser,5,2250
+2025-12-27,Penang,Consultation,3,300
+2025-12-28,Selangor,Facial,5,900
+2025-12-28,Selangor,Laser,9,4050
+2025-12-28,Selangor,Consultation,6,600
+2025-12-28,Kuala Lumpur,Facial,8,1440
+2025-12-28,Kuala Lumpur,Laser,7,3150
+2025-12-28,Kuala Lumpur,Consultation,5,500
+2025-12-28,Penang,Facial,8,1440
+2025-12-28,Penang,Laser,3,1350
+2025-12-28,Penang,Consultation,4,400
+2025-12-29,Selangor,Facial,4,720
+2025-12-29,Selangor,Laser,5,2250
+2025-12-29,Selangor,Consultation,6,600
+2025-12-29,Kuala Lumpur,Facial,7,1260
+2025-12-29,Kuala Lumpur,Laser,5,2250
+2025-12-29,Kuala Lumpur,Consultation,9,900
+2025-12-29,Penang,Facial,5,900
+2025-12-29,Penang,Laser,8,3600
+2025-12-29,Penang,Consultation,5,500
+2025-12-30,Selangor,Facial,4,720
+2025-12-30,Selangor,Laser,5,2250
+2025-12-30,Selangor,Consultation,2,200
+2025-12-30,Kuala Lumpur,Facial,6,1080
+2025-12-30,Kuala Lumpur,Laser,6,2700
+2025-12-30,Kuala Lumpur,Consultation,4,400
+2025-12-30,Penang,Facial,3,540
+2025-12-30,Penang,Laser,4,1800
+2025-12-30,Penang,Consultation,4,400
+2025-12-31,Selangor,Facial,6,1080
+2025-12-31,Selangor,Laser,3,1350
+2025-12-31,Selangor,Consultation,4,400
+2025-12-31,Kuala Lumpur,Facial,6,1080
+2025-12-31,Kuala Lumpur,Laser,5,2250
+2025-12-31,Kuala Lumpur,Consultation,6,600
+2025-12-31,Penang,Facial,6,1080
+2025-12-31,Penang,Laser,8,3600
+2025-12-31,Penang,Consultation,5,500
